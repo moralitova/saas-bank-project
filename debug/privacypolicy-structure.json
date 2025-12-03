@@ -1,0 +1,6790 @@
+{
+  "components": {
+    "Global0007": {
+      "author": "Storylens",
+      "category": "global",
+      "context": [
+        "Homepage",
+        "something"
+      ],
+      "custom": false,
+      "name": "Global",
+      "client_id": "Global0007",
+      "type": "global",
+      "zIndex": 200,
+      "isStatic": true,
+      "component": null
+    },
+    "Section8A9Q": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Section8A9Q",
+      "givenName": "ColumnContainer",
+      "props": {
+        "componentData": {
+          "properties": {
+            "data-column": "true"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "backgroundColor": "var(--vId-color-token-c)",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "mobile": {
+            "flexDirection": "column"
+          }
+        }
+      },
+      "component": null
+    },
+    "DivtFrz": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivtFrz",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "content box",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "60px 0px 60px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Section8A9Q"
+    },
+    "Span44oX": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span44oX",
+      "props": {
+        "componentData": {
+          "children": "<p>Privacy Policy</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "56px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "64px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "50px",
+            "textAlign": "center",
+            "lineHeight": "60px"
+          },
+          "mobile": {
+            "fontSize": "35px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "45px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivtFrz",
+      "component": null
+    },
+    "Paragraph2qDo": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph2qDo",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>North Georgia Bank, our privacy of our users. This privacy policy describes the types of information we collect and how we use it when you access or use our website, mobile application (if applicable), and related services (collectively, the \"service\"). </p> ",
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "[Brand Name] , our privacy of our users . This Privacy Policy describes the types of information we collect and how we use it when you access or use our website, mobile application (if applicable), and related services (collectively, the \"Service\"). \n\n"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "justifyContent": "center",
+            "alignItems": "center",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 40px",
+            "textAlign": "left",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 30px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivtFrz",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Diven8u": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Diven8u",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 30px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphEpZE": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphEpZE",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>To exercise any of these rights, please contact us using the information provided in Section 10 below.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Diven8u",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "DivTWaw": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivTWaw",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphKIzd": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphKIzd",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We collect several types of information, depending on how you interact with the Service:</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivTWaw",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanQ809": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanQ809",
+      "props": {
+        "componentData": {
+          "children": "<p>1. Information We Collect</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivTWaw",
+      "component": null
+    },
+    "Div80tZ": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div80tZ",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivTWaw"
+    },
+    "ParagraphHM35": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphHM35",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Personal Information</strong>: This may include information that can be used to identify you directly, such as:&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div80tZ",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphBin2": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphBin2",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p><br></p><p><strong>a) Name&nbsp;</strong></p><p><br></p><p><strong>b) Email address&nbsp;</strong></p><p><br></p><p><strong>c) Phone number&nbsp;</strong></p><p><br></p><p><strong>d) Billing address&nbsp;</strong></p><p><br></p><p><strong>e) Shipping address&nbsp;</strong></p><p><br></p><p><strong>f) Generic information (collected only with your explicit consent)&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 20px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div80tZ",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "DivihMm": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivihMm",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivTWaw"
+    },
+    "ParagraphMDPM": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphMDPM",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Non-Personal Information: This may include information that cannot be used to identify you directly, such as:&nbsp;&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivihMm",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphNX0O": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphNX0O",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p><br></p><p><strong>a) Device information (e.g., IP address, browser type, operating system)&nbsp;</strong></p><p><br></p><p><strong>b) Usage data (e.g., pages viewed, search queries, time spent on the Service)&nbsp;</strong></p><p><br></p><p><strong>c) Demographic information (e.g., age, gender, location)&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 20px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivihMm",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "DivZ5EB": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivZ5EB",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphxUbg": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphxUbg",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We collect information through various methods when you use the Service:&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivZ5EB",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanWE3Z": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanWE3Z",
+      "props": {
+        "componentData": {
+          "children": "<p>2. How We Collect Information&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivZ5EB",
+      "component": null
+    },
+    "DivTsnJ": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivTsnJ",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivZ5EB"
+    },
+    "Paragraph9BFM": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph9BFM",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Directly from you: </strong>You may provide us with personal information when you create an account, purchase a product, subscribe to a service, or contact us for support.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivTsnJ",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphsYFg": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphsYFg",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Automatically: </strong>We collect non-personal information through cookies and other tracking technologies. You can find more information about cookies in Section 7 below.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivTsnJ",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphHeQW": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphHeQW",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Third-Party Sources: </strong>We may collect information from third-party sources, such as public databases or social media platforms, but only with your consent.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivTsnJ",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "DivXXCy": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivXXCy",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphRD2w": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphRD2w",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We use the information we collect for various purposes, including:</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivXXCy",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpaneyOA": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpaneyOA",
+      "props": {
+        "componentData": {
+          "children": "<p>3. How We Use Your Information&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivXXCy",
+      "component": null
+    },
+    "Divoo3w": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divoo3w",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "16px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivXXCy"
+    },
+    "ParagraphF4m8": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphF4m8",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>To process your orders and transactions&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Paragraph2bIX": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph2bIX",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>To personalize your experience on the Service&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Paragraph9WAE": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph9WAE",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>To send you marketing communications (with your consent)</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Paragraphkmxh": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraphkmxh",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>To respond to your inquiries and requests&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphltuC": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphltuC",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>To improve the Service&nbsp;&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphzthU": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphzthU",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* To<strong> comply with legal and regulatory obligations&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divoo3w",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Divl3h6": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divl3h6",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphlJz5": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphlJz5",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We process your information based on the following legal grounds:&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divl3h6",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanuoAA": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanuoAA",
+      "props": {
+        "componentData": {
+          "children": "<p>4. Legal Basis for Processing</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Divl3h6",
+      "component": null
+    },
+    "DivCTWU": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivCTWU",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "16px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Divl3h6"
+    },
+    "ParagraphAni4": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphAni4",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Consent: </strong>We will obtain your explicit consent before processing your personal information for marketing purposes or collecting sensitive information.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivCTWU",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphYo5e": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphYo5e",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Contract: We may process your information to fulfill our contractual obligations to you, such as processing your order.&nbsp;</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivCTWU",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Paragraph9S1S": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph9S1S",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Legitimate Interest: </strong>We may process your information for our legitimate interests, such as improving the Service or preventing fraud. We will always balance our legitimate interests against your privacy rights.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivCTWU",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphDSVx": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphDSVx",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Legal Obligation: </strong>We may be required to process your information to comply with legal or regulatory requirements.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivCTWU",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Div4N6Y": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div4N6Y",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphwkFQ": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphwkFQ",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>You have certain rights regarding your personal information under applicable data privacy laws. These rights may include:&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div4N6Y",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Spanf8Bs": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Spanf8Bs",
+      "props": {
+        "componentData": {
+          "children": "<p>5. Your Data Rights&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Div4N6Y",
+      "component": null
+    },
+    "Div9MMr": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div9MMr",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Div",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Div4N6Y"
+    },
+    "ParagraphhWAG": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphhWAG",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Access: </strong>You have the right to request access to the personal information we hold about you</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphxWIw": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphxWIw",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Rectification: </strong>You have the right to request that we correct any inaccurate or incomplete personal information we hold about you.</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphdDUT": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphdDUT",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Erasure: </strong>You have the right to request that we erase your personal information.</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphJEZ9": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphJEZ9",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Restrict Processing: </strong>You have the right to request that we restrict the processing of your personal information.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphUiDl": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphUiDl",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Data Portability: </strong>You have the right to request that we transfer your personal information to another controller.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "ParagraphN4AZ": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphN4AZ",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>* <strong>Right to Object: </strong>You have the right to object to the processing of your personal information.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div9MMr",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Divsgj0": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divsgj0",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "Paragraph8OQL": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph8OQL",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We will retain your personal information for as long as necessary to fulfill the purposes for which it was collected and to comply with our legal and regulatory obligations. We will then delete your personal information in a secure manner.</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divsgj0",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanrZll": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanrZll",
+      "props": {
+        "componentData": {
+          "children": "<p>6. Data Retention</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Divsgj0",
+      "component": null
+    },
+    "Divu6XH": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divu6XH",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "Paragraph6f8v": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph6f8v",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We may use cookies and other tracking technologies to collect information about your activity on the Service. Cookies are small data files that are stored on your device when you visit a website. They allow us to track your preferences and activity over time.&nbsp;</p><p>You can choose to disable cookies through your browser settings. However, please note that disabling cookies may limit your ability to use certain features of the Service.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divu6XH",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanboEM": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanboEM",
+      "props": {
+        "componentData": {
+          "children": "<p>7. Cookies and Other Tracking Technologies&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Divu6XH",
+      "component": null
+    },
+    "Divre20": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divre20",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "ParagraphBPBD": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "ParagraphBPBD",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We take reasonable steps to protect your personal information from unauthorized access, disclosure, alteration, or destruction. However, no website or internet transmission is completely secure. We cannot guarantee the security of your information.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Divre20",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "Spanhdtr": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Spanhdtr",
+      "props": {
+        "componentData": {
+          "children": "<p>8. Security</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Divre20",
+      "component": null
+    },
+    "DivEhfR": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivEhfR",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "Paragraphs8v2": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraphs8v2",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Our Service is not directed to children under the age of 13. We do not knowingly collect personal information from children under the age of 13.&nbsp;</p><p>If you are a parent or guardian and you believe your child under 13 has provided us with personal information, please contact us using the information provided in Section 10 below. We will delete the information from our systems.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivEhfR",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanBrze": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanBrze",
+      "props": {
+        "componentData": {
+          "children": "<p>9. Children's Privacy</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivEhfR",
+      "component": null
+    },
+    "DivWljK": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivWljK",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "Paragraph897T": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraph897T",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>If you have any questions about this privacy policy, please contact us:\n\nBy email: privacy@northgeorgiabank.com\n\nBy mail: 770-555-1212 </p> ",
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "If you have any questions about this Privacy Policy, please contact us: \n\nBy email: [company mail address] \n\nBy mail: [company phone number] "
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "DivWljK",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanHx79": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanHx79",
+      "props": {
+        "componentData": {
+          "children": "<p>10. Contact us</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "DivWljK",
+      "component": null
+    },
+    "Div4gzy": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div4gzy",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 20px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "padding": "0px 0px 30px 0px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "DivtFrz"
+    },
+    "Paragraphla6z": {
+      "isListed": "true",
+      "custom": "true",
+      "name": "Paragraph",
+      "category": "Text",
+      "type": "text",
+      "main": "UI/Text/index.jsx",
+      "client_id": "Paragraphla6z",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on the Service. You are advised to review this Privacy Policy periodically for any changes.&nbsp;</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "textAlign": "center"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "padding": "0px 0px 10px 0px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "parent": "Div4gzy",
+      "givenName": "Paragraph",
+      "component": null
+    },
+    "SpanhOMy": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanhOMy",
+      "props": {
+        "componentData": {
+          "children": "<p>11. Changes to this privacy policy</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "24px",
+            "fontWeight": "700",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 20px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "32px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "lineHeight": "34px"
+          },
+          "mobile": {
+            "fontSize": "24px",
+            "textAlign": "center",
+            "letterSpacing": "0px",
+            "lineHeight": "34px"
+          }
+        }
+      },
+      "givenName": "heading",
+      "zIndex": "1",
+      "parent": "Div4gzy",
+      "component": null
+    },
+    "SpannYpD": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpannYpD",
+      "props": {
+        "componentData": {
+          "children": "<p>Designed with <a href=\"https://codedesign.ai/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Codedesig</strong></a><strong>n.ai</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "columnGap": "32px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "color": "#ffffffbf",
+            "letterSpacing": "0px",
+            "lineHeight": "26px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "left",
+            "opacity": "100%"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "givenName": "copyright",
+      "zIndex": "1",
+      "parent": "SectionGW4q",
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      },
+      "component": null
+    },
+    "SectionGW4q": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "SectionGW4q",
+      "component": null,
+      "givenName": "Footer",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "100px 16px 30px 16px",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "16px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          },
+          "tablet": {
+            "padding": "50px 16px 16px 16px"
+          },
+          "mobile": {
+            "padding": "16px 16px 16px 16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q",
+        "clientIdMap": {
+          "SectionYVpH": "SectionGW4q",
+          "SpanSFK2": "SpanKOCH",
+          "SpanbqG5": "SpanuleF",
+          "DivhZzF": "Divuora",
+          "DivrSEQ": "DivAE5g",
+          "Span8WcH": "SpanI5e5",
+          "SpanD6fh": "SpanpsXY",
+          "SpanLitx": "SpaniArg",
+          "Span3xU3": "Spanumn2",
+          "DivJTa3": "Div1ftp",
+          "DivyR94": "DivDmuv",
+          "DivO77E": "Div5m88",
+          "ButtonyyOq": "ButtonQnz1",
+          "DivS82E": "Div1yUl",
+          "DivEv0t": "DivrcMy",
+          "ContainerWY5U": "Containerm7aG",
+          "Div8KBX": "Div2Jn0",
+          "SpanmQS1": "SpanlUPi",
+          "SpanoSxm": "SpanC7v1",
+          "SpankMQs": "Span9x7I",
+          "HTMLCodeiqxI": "HTMLCodex0zg",
+          "HTMLCodeEGe1": "HTMLCodePhkT",
+          "HTMLCoderBX6": "HTMLCodevpUQ",
+          "HTMLCode7cIw": "HTMLCodela9R",
+          "HTMLCodefSDN": "HTMLCodeY8XV",
+          "DivXuUh": "DivH2JT",
+          "SpanveHk": "SpanrHyB",
+          "InputpHFV": "InputkH3y"
+        },
+        "linkedComponentMetaId": "linkedSectionYVpH"
+      }
+    },
+    "SpanKOCH": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanKOCH",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Menu</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "lineHeight": "30px",
+            "padding": "0px 0px 10px 0px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "Divuora",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanuleF": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanuleF",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Home</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Home",
+      "parent": "Divuora",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Divuora": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Divuora",
+      "component": null,
+      "givenName": "Div block",
+      "parent": "DivAE5g",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "alignItems": "flex-start",
+            "rowGap": "10px"
+          },
+          "mobile": {
+            "alignItems": "center"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "DivAE5g": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivAE5g",
+      "component": null,
+      "givenName": "menu block",
+      "parent": "Div5m88",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 20px 0px 20px",
+            "justifyContent": "flex-start",
+            "rowGap": "10px"
+          },
+          "tablet": {
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "zIndex": 50,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanI5e5": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanI5e5",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Address</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "lineHeight": "30px",
+            "padding": "0px 0px 10px 0px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "Div1ftp",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanpsXY": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanpsXY",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>123 Main Street, Atlanta, GA 30303 </p> ",
+          "anchor": {
+            "linkType": "tel:",
+            "url": "tel:0000000000"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company address"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          },
+          "mobile": {
+            "textAlign": "center"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Address",
+      "parent": "Div1ftp",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpaniArg": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpaniArg",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>support@northgeorgiabank.com </p> ",
+          "anchor": {
+            "linkType": "mailto:",
+            "url": "mailto:example@email.com"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company email address"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "alignItems": "stretch",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "email",
+      "parent": "Div1ftp",
+      "zIndex": 50,
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Spanumn2": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Spanumn2",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>555-123-4567 </p> ",
+          "anchor": {
+            "linkType": "tel:",
+            "url": "tel:0000000000"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company phone number"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "number",
+      "parent": "Div1ftp",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Div1ftp": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Div1ftp",
+      "component": null,
+      "givenName": "adress",
+      "parent": "DivDmuv",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "alignItems": "flex-start",
+            "rowGap": "10px"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "alignItems": "center"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "DivDmuv": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivDmuv",
+      "component": null,
+      "givenName": "address block",
+      "parent": "Div5m88",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 20px 0px 20px",
+            "flexDirection": "column",
+            "justifyContent": "space-between",
+            "rowGap": "20px"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "32px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Div5m88": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Div5m88",
+      "component": null,
+      "givenName": "right content",
+      "parent": "Containerm7aG",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "justifyContent": "space-between"
+          },
+          "tablet": {
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "20px"
+          },
+          "mobile": {
+            "flexDirection": "column",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "ButtonQnz1": {
+      "category": "Buttons",
+      "context": [
+        "Homepage",
+        "twofoot"
+      ],
+      "custom": "true",
+      "main": "UI/Button/index.js",
+      "name": "Button",
+      "type": "button",
+      "isStatic": false,
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 30px 10px 30px",
+            "backgroundColor": "var(--vId-color-token-a)",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderStyle": "groove groove groove groove",
+            "borderColor": "var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a)",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "letterSpacing": "0px",
+            "lineHeight": "28px"
+          }
+        },
+        "componentData": {
+          "elementType": "p",
+          "children": "<p>Contact Us</p>",
+          "events": {
+            "onClick": {
+              "cd_event_08e80d4e-e94b-4bae-ab2c-f16bb89f652d": [
+                "cd_fn_53907adb-a568-4a62-8216-5c033ecbdf9d"
+              ]
+            }
+          },
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "hover": {
+          "global": {
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderColor": "var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b)",
+            "color": "#ffffff",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderStyle": "groove groove groove groove"
+          }
+        }
+      },
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1620120925/storylens-dev/static/_1620120925_70331.png",
+        "width": 138,
+        "height": 48
+      },
+      "isListed": "true",
+      "client_id": "ButtonQnz1",
+      "givenName": "Button",
+      "parent": "Div1yUl",
+      "formElementType": "submit",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ],
+      "executableInternalFunctions": {
+        "onClick": [
+          "onSubmitForm"
+        ]
+      },
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Div1yUl": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div1yUl",
+      "name": "Form",
+      "isListed": "true",
+      "custom": "true",
+      "type": "form",
+      "givenName": "contct block",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "backgroundColor": "#ffffff",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "borderRadius": "8px 8px 8px 8px "
+          },
+          "tablet": {
+            "padding": "15px 15px 15px 15px"
+          },
+          "mobile": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "rowGap": "10px"
+          }
+        },
+        "componentData": {
+          "tagName": "form",
+          "formName": "subscribe"
+        }
+      },
+      "component": null,
+      "parent": "DivrcMy",
+      "updatedFrom": [
+        "legacyFormElement"
+      ],
+      "componentType": "form-component-v1",
+      "settingsRenderer": "Builder/ElementSettingsRenderer/form-component-v1.jsx",
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "DivrcMy": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivrcMy",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "left content",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "justifyContent": "space-between",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "30px"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "20px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Containerm7aG",
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Containerm7aG": {
+      "name": "Container",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Containerm7aG",
+      "component": null,
+      "classes": [
+        "container"
+      ],
+      "givenName": "Container block",
+      "parent": "SectionGW4q",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "16px 0px 16px 0px",
+            "justifyContent": "space-between",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "flexDirection": "column",
+            "flexWrap": "nowrap",
+            "alignItems": "center",
+            "rowGap": "16px"
+          },
+          "mobile": {
+            "padding": "30px 0px 16px 0px",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Div2Jn0": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Div2Jn0",
+      "component": null,
+      "givenName": "Div block",
+      "parent": "SectionGW4q",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "backgroundColor": "#ccc"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanlUPi": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanlUPi",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Contact</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Contact",
+      "parent": "Divuora",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanC7v1": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanC7v1",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Service</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "service",
+            "url": "service"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "service",
+      "parent": "Divuora",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Span9x7I": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span9x7I",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>About</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "about",
+            "url": "about"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "about",
+      "parent": "Divuora",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "HTMLCodex0zg": {
+      "uniqueId": "HTMLCodex0zg",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodex0zg",
+      "givenName": "HTML Code",
+      "parent": "DivH2JT",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M19.254 2C15.312 2 13 4.082 13 8.826V13H8v5h5v12h5V18h4l1-5h-5V9.672C18 7.885 18.583 7 20.26 7H23V2.205C22.526 2.141 21.145 2 19.254 2\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.facebook.com/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            },
+            "backgroundColor": "#00000000"
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "HTMLCodePhkT": {
+      "uniqueId": "HTMLCodePhkT",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodePhkT",
+      "givenName": "HTML Code",
+      "parent": "DivH2JT",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M16 6c-3.766 0-7.094.39-9.125.688c-1.68.246-3.035 1.511-3.344 3.187C3.27 11.301 3 13.387 3 16s.27 4.7.531 6.125c.309 1.676 1.664 2.945 3.344 3.188c2.04.296 5.379.687 9.125.687c3.746 0 7.086-.39 9.125-.688c1.68-.242 3.035-1.511 3.344-3.187c.261-1.43.531-3.52.531-6.125s-.266-4.695-.531-6.125c-.309-1.676-1.664-2.941-3.344-3.188C23.094 6.391 19.765 6 16 6m0 2c3.633 0 6.879.371 8.844.656A1.966 1.966 0 0 1 26.5 10.25c.242 1.32.5 3.277.5 5.75c0 2.469-.258 4.43-.5 5.75a1.957 1.957 0 0 1-1.656 1.594C22.87 23.629 19.609 24 16 24c-3.61 0-6.875-.371-8.844-.656A1.962 1.962 0 0 1 5.5 21.75C5.258 20.43 5 18.477 5 16c0-2.48.258-4.43.5-5.75a1.962 1.962 0 0 1 1.656-1.594C9.117 8.371 12.367 8 16 8m-3 2.281V21.72l1.5-.844l7-4L23 16l-1.5-.875l-7-4zm2 3.438L18.969 16L15 18.281z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.youtube.com/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "HTMLCodevpUQ": {
+      "uniqueId": "HTMLCodevpUQ",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodevpUQ",
+      "givenName": "HTML Code",
+      "parent": "DivH2JT",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M11.469 5C7.918 5 5 7.914 5 11.469v9.062C5 24.082 7.914 27 11.469 27h9.062C24.082 27 27 24.086 27 20.531V11.47C27 7.918 24.086 5 20.531 5zm0 2h9.062A4.463 4.463 0 0 1 25 11.469v9.062A4.463 4.463 0 0 1 20.531 25H11.47A4.463 4.463 0 0 1 7 20.531V11.47A4.463 4.463 0 0 1 11.469 7m10.437 2.188a.902.902 0 0 0-.906.906c0 .504.402.906.906.906a.902.902 0 0 0 .907-.906a.902.902 0 0 0-.907-.906M16 10c-3.3 0-6 2.7-6 6s2.7 6 6 6s6-2.7 6-6s-2.7-6-6-6m0 2c2.223 0 4 1.777 4 4s-1.777 4-4 4s-4-1.777-4-4s1.777-4 4-4\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.instagram.com/accounts/login/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "HTMLCodela9R": {
+      "uniqueId": "HTMLCodela9R",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodela9R",
+      "givenName": "HTML Code",
+      "parent": "DivH2JT",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M8.643 4A2.641 2.641 0 0 0 6 6.64C6 8.1 7.183 9.31 8.64 9.31c1.459 0 2.643-1.21 2.643-2.668A2.64 2.64 0 0 0 8.643 4m12.892 7c-2.219 0-3.488 1.16-4.098 2.314h-.064v-2.003H13V26h4.557v-7.271c0-1.916.144-3.768 2.515-3.768c2.337 0 2.371 2.185 2.371 3.889V26H27v-8.068C27 13.984 26.151 11 21.535 11m-15.172.31V26h4.56V11.31z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.linkedin.com/login",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "HTMLCodeY8XV": {
+      "uniqueId": "HTMLCodeY8XV",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodeY8XV",
+      "givenName": "HTML Code",
+      "parent": "DivH2JT",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M28 8.559a9.813 9.813 0 0 1-2.828.773a4.94 4.94 0 0 0 2.164-2.723a9.92 9.92 0 0 1-3.125 1.196a4.924 4.924 0 0 0-8.52 3.367c0 .387.043.762.13 1.121A13.957 13.957 0 0 1 5.67 7.148a4.885 4.885 0 0 0-.667 2.477c0 1.707.867 3.215 2.191 4.098a4.895 4.895 0 0 1-2.23-.618v.063a4.922 4.922 0 0 0 3.95 4.828a4.902 4.902 0 0 1-2.224.086a4.932 4.932 0 0 0 4.598 3.422A9.875 9.875 0 0 1 4 23.539a13.924 13.924 0 0 0 7.547 2.215c9.058 0 14.012-7.504 14.012-14.012c0-.21-.008-.426-.016-.637A10.085 10.085 0 0 0 28 8.56z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://twitter.com/i/flow/login",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "DivH2JT": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivH2JT",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "social",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "row",
+            "columnGap": "30px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "columnGap": "20px"
+          }
+        }
+      },
+      "parent": "SectionGW4q",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "SpanrHyB": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanrHyB",
+      "props": {
+        "componentData": {
+          "children": "<p>North Georgia Bank </p> ",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Name for the brand",
+            "wordcount": "1-2 words",
+            "wordlimit": "2"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "30px",
+            "fontWeight": "600",
+            "color": "#ffffffff",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "40px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "DivrcMy",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "InputkH3y": {
+      "formElementType": "email",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "12px 16px 12px 16px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "color": "#000000",
+            "lineHeight": "24px",
+            "backgroundColor": "#ffffff",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px 8px 8px 8px",
+            "borderWidth": "0px 0px 0px 0px",
+            "borderStyle": "none none none none",
+            "borderColor": "transparent transparent transparent transparent",
+            "boxShadow": "0px 1px 2px 0px #0000000c"
+          }
+        },
+        "componentData": {
+          "fieldName": "Email",
+          "inputType": "email",
+          "placeholder": "Do you have any questions?",
+          "properties": {
+            "required": "true",
+            "pattern": "^[\\w.%+-]+@[\\w.-]+\\.[a-zA-Z]{2,}$"
+          }
+        },
+        "placeholder": {
+          "global": {
+            "color": "#667085"
+          }
+        }
+      },
+      "isListed": "true",
+      "category": "Forms",
+      "context": [
+        "Homepage",
+        "last"
+      ],
+      "isStatic": false,
+      "main": "UI/Input/Input.jsx",
+      "name": "Input",
+      "custom": "true",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/storylens/image/upload/v1622278740/static/input.svg",
+        "height": 50,
+        "width": 274
+      },
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParent"
+      ],
+      "hideElementSettingsMenu": [
+        "Input Settings"
+      ],
+      "type": "form",
+      "client_id": "InputkH3y",
+      "givenName": "Field - First Name",
+      "zIndex": "1",
+      "parent": "Div1yUl",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionGW4q"
+      }
+    },
+    "Divue6J": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divue6J",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Header wrap",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "backgroundColor": "var(--vId-color-token-c)",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "component": null,
+      "zIndex": 1000,
+      "linkedProps": {
+        "instanceId": "Divue6J",
+        "clientIdMap": {
+          "DivDsse": "Divue6J",
+          "Fonts7S7a": "FontsZehh",
+          "DivqPrD": "Divizz7",
+          "SpansvLf": "SpanQapK",
+          "FontsDYNc": "Fontskru9",
+          "DivpDT6": "DivDGhJ",
+          "Buttonn3ZI": "ButtonmnxE",
+          "SpanbPKm": "SpanuIs9",
+          "Span9dXT": "SpanlpbN",
+          "SpanQjqO": "Span5132",
+          "Divdpyj": "Div81pR",
+          "ContainerXCf4": "Containerm9N5",
+          "SpaneNVr": "Span42Uh"
+        },
+        "linkedComponentMetaId": "linkedDivDsse"
+      }
+    },
+    "FontsZehh": {
+      "custom": "true",
+      "tags": [
+        "font"
+      ],
+      "category": "Icons",
+      "name": "Fonts",
+      "isListed": "true",
+      "type": "component",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1619445497/storylens-dev/static/_1619445498_34786.png",
+        "width": 61,
+        "height": 58
+      },
+      "context": [
+        "Homepage",
+        "home"
+      ],
+      "isStatic": false,
+      "main": "UI/Fonts/index.jsx",
+      "props": {
+        "componentData": {
+          "font": "fab fa-fonticons-fi",
+          "icon": "fas fa-bars"
+        },
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "color": "var(--vId-color-token-d)",
+            "fontSize": "22px"
+          }
+        }
+      },
+      "client_id": "FontsZehh",
+      "givenName": "Icon",
+      "parent": "Divizz7",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Divizz7": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divizz7",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "hamberger",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        },
+        "componentData": {
+          "linkAction": {
+            "action-c97c5144-2813-40a2-935b-3a75f1db91e9": {
+              "actionId": "action-c97c5144-2813-40a2-935b-3a75f1db91e9",
+              "titleType": "onClick",
+              "actionType": "onClick",
+              "selectedUpdateOption": "showElement",
+              "targetElementId": "Div81pR",
+              "cssCode": "display:flex;",
+              "toggleBehaviour": false
+            }
+          }
+        }
+      },
+      "parent": "Containerm9N5",
+      "component": null,
+      "executableInternalFunctions": {
+        "onClick": [
+          "onLinkClickAction"
+        ]
+      },
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "SpanQapK": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanQapK",
+      "props": {
+        "componentData": {
+          "children": "<p>Home</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Fontskru9": {
+      "custom": "true",
+      "tags": [
+        "font"
+      ],
+      "category": "Icons",
+      "name": "Fonts",
+      "isListed": "true",
+      "type": "component",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1619445497/storylens-dev/static/_1619445498_34786.png",
+        "width": 61,
+        "height": 58
+      },
+      "context": [
+        "Homepage",
+        "home"
+      ],
+      "isStatic": false,
+      "main": "UI/Fonts/index.jsx",
+      "props": {
+        "componentData": {
+          "font": "fab fa-fonticons-fi",
+          "icon": "fas fa-times",
+          "linkAction": {
+            "action-1f70c54b-681e-4a07-b839-4acd8747f5cb": {
+              "actionId": "action-1f70c54b-681e-4a07-b839-4acd8747f5cb",
+              "titleType": "onClick",
+              "actionType": "onClick",
+              "selectedUpdateOption": "hideElement",
+              "targetElementId": "Div81pR",
+              "cssCode": "display:none;",
+              "toggleBehaviour": false
+            }
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "color": "#ffffff",
+            "textAlign": "left",
+            "fontSize": "22px"
+          },
+          "mobile": {
+            "textAlign": "right"
+          }
+        }
+      },
+      "client_id": "Fontskru9",
+      "givenName": "Icon",
+      "parent": "DivDGhJ",
+      "executableInternalFunctions": {
+        "onClick": [
+          "onLinkClickAction"
+        ]
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "DivDGhJ": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivDGhJ",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "close",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "alignItems": "flex-end"
+          },
+          "mobile": {
+            "alignItems": "flex-end"
+          }
+        }
+      },
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "ButtonmnxE": {
+      "category": "Buttons",
+      "context": [
+        "Homepage",
+        "twofoot"
+      ],
+      "custom": "true",
+      "main": "UI/Button/index.js",
+      "name": "Button",
+      "type": "button",
+      "isStatic": false,
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 30px 10px 30px",
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderStyle": "groove groove groove groove",
+            "borderColor": "var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b)",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "letterSpacing": "0px",
+            "lineHeight": "28px"
+          }
+        },
+        "componentData": {
+          "elementType": "p",
+          "children": "<p>Start Banking </p> ",
+          "events": {
+            "onClick": {
+              "cd_event_08e80d4e-e94b-4bae-ab2c-f16bb89f652d": [
+                "cd_fn_53907adb-a568-4a62-8216-5c033ecbdf9d"
+              ]
+            }
+          },
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Header CTA Button",
+            "wordcount": "1-3 words",
+            "wordlimit": "3"
+          }
+        },
+        "hover": {
+          "global": {
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderWidth": "1px 1px 1px 1px ",
+            "borderColor": "#000000 #000000 #000000 #000000 ",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1620120925/storylens-dev/static/_1620120925_70331.png",
+        "width": 138,
+        "height": 48
+      },
+      "isListed": "true",
+      "client_id": "ButtonmnxE",
+      "givenName": "Button",
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "SpanuIs9": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanuIs9",
+      "props": {
+        "componentData": {
+          "children": "<p>Contact</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "contact",
+      "zIndex": "1",
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "SpanlpbN": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanlpbN",
+      "props": {
+        "componentData": {
+          "children": "<p>Service</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "service",
+            "url": "service"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "service",
+      "zIndex": "1",
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Span5132": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span5132",
+      "props": {
+        "componentData": {
+          "children": "<p>About</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "about",
+            "url": "about"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "about",
+      "zIndex": "1",
+      "parent": "Div81pR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Div81pR": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div81pR",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "headerlinks",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "row",
+            "justifyContent": "space-around",
+            "alignItems": "center",
+            "columnGap": "32px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "columnGap": "0px",
+            "rowGap": "20px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          },
+          "mobile": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "rowGap": "20px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          }
+        }
+      },
+      "parent": "Containerm9N5",
+      "zIndex": "3000",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Containerm9N5": {
+      "name": "Container",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Containerm9N5",
+      "givenName": "heade block",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 0px 10px 0px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "backgroundColor": "#00000000",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "borderRadius": "0px 30px 0px 0px "
+          },
+          "tablet": {
+            "padding": "0px 16px 0px 16px",
+            "flexDirection": "row-reverse",
+            "flexWrap": "nowrap",
+            "justifyContent": "space-between"
+          },
+          "mobile": {
+            "padding": "0px 6px 0px 6px",
+            "flexDirection": "row-reverse",
+            "flexWrap": "wrap",
+            "justifyContent": "space-between",
+            "alignItems": "center"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Divue6J",
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    },
+    "Span42Uh": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span42Uh",
+      "props": {
+        "componentData": {
+          "children": "<p>North Georgia Bank</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Name for the brand",
+            "wordcount": "1-2 words",
+            "wordlimit": "2"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "30px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "40px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "var(--vId-color-token-d)"
+          },
+          "mobile": {
+            "color": "var(--vId-color-token-d)"
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "Containerm9N5",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divue6J"
+      }
+    }
+  },
+  "layouts": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "Divue6J",
+        "x": "auto",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "auto",
+        "maxW": "1980px"
+      },
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "auto",
+        "y": "0px",
+        "i": "Section8A9Q",
+        "minH": "auto",
+        "minW": "20px",
+        "position": "relative",
+        "display": "flex",
+        "maxW": "1980px",
+        "x1": "auto"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "auto",
+        "y": "0px",
+        "i": "SectionGW4q",
+        "minH": "20px",
+        "minW": "20px",
+        "display": "flex",
+        "position": "relative",
+        "maxW": "1980px",
+        "x1": "auto"
+      }
+    ],
+    "md": [
+      {
+        "i": "Divue6J"
+      },
+      {
+        "i": "Section8A9Q",
+        "minH": "20px"
+      },
+      {
+        "y": "5px",
+        "i": "SectionGW4q"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Divue6J"
+      },
+      {
+        "i": "Section8A9Q"
+      },
+      {
+        "i": "SectionGW4q"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Divue6J"
+      },
+      {
+        "i": "Section8A9Q"
+      },
+      {
+        "i": "SectionGW4q"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Divue6J"
+      },
+      {
+        "i": "Section8A9Q"
+      },
+      {
+        "i": "SectionGW4q"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Divue6J"
+      },
+      {
+        "i": "Section8A9Q"
+      },
+      {
+        "i": "SectionGW4q"
+      }
+    ]
+  },
+  "meta": {
+    "name": "Privacy Policy",
+    "id": "privacypolicy",
+    "previewImage": "",
+    "activeBreakpoints": [
+      "lg",
+      "md",
+      "sm"
+    ],
+    "autoResponsiveComponents": {
+      "md": [],
+      "sm": [],
+      "bp_1280": [],
+      "bp_1440": [],
+      "bp_1920": []
+    },
+    "isPageAiGeneratable": true,
+    "pagePrompt": "Privacy",
+    "aiGenerationCount": 1
+  },
+  "Divue6J": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0auto",
+        "y": "0px",
+        "i": "Containerm9N5",
+        "maxW": "1200px",
+        "position": "relative",
+        "display": "flex",
+        "x1": "auto",
+        "parent": "Divue6J"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Divizz7": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "FontsZehh",
+        "minW": "10px",
+        "minH": "10px",
+        "display": "block",
+        "parent": "Divizz7"
+      }
+    ],
+    "sm": [
+      {
+        "i": "FontsZehh"
+      }
+    ],
+    "md": [
+      {
+        "w": "auto",
+        "h": "auto",
+        "i": "FontsZehh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "FontsZehh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "FontsZehh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "FontsZehh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "DivDGhJ": {
+    "lg": [
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Fontskru9",
+        "x1": "0px",
+        "y1": "0px",
+        "minW": "10px",
+        "minH": "10px",
+        "display": "block",
+        "parent": "DivDGhJ"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Fontskru9"
+      }
+    ],
+    "md": [
+      {
+        "w": "auto",
+        "h": "auto",
+        "i": "Fontskru9"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Fontskru9"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Fontskru9"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Fontskru9"
+      }
+    ]
+  },
+  "Div81pR": {
+    "lg": [
+      {
+        "i": "DivDGhJ",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "none",
+        "parent": "Div81pR"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanQapK",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div81pR",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Span5132",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div81pR",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanlpbN",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div81pR",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanuIs9",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div81pR",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "ButtonmnxE",
+        "position": "relative",
+        "parent": "Div81pR",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivDGhJ"
+      },
+      {
+        "i": "SpanQapK"
+      },
+      {
+        "i": "Span5132"
+      },
+      {
+        "i": "SpanlpbN"
+      },
+      {
+        "i": "SpanuIs9"
+      },
+      {
+        "i": "ButtonmnxE"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivDGhJ",
+        "w": "100%",
+        "display": "flex",
+        "static": false,
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanQapK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5132",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanlpbN",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanuIs9",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "ButtonmnxE",
+        "static": false,
+        "display": "none"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanQapK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5132",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanlpbN",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanuIs9",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanQapK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5132",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanlpbN",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanuIs9",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanQapK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5132",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanlpbN",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanuIs9",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "Containerm9N5": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "Divizz7",
+        "x": "0px",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "none",
+        "parent": "Containerm9N5"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Span42Uh",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Containerm9N5",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "i": "Div81pR",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "flex",
+        "parent": "Containerm9N5",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Divizz7",
+        "static": false
+      },
+      {
+        "i": "Div81pR"
+      },
+      {
+        "i": "Span42Uh"
+      }
+    ],
+    "md": [
+      {
+        "i": "Divizz7",
+        "display": "flex"
+      },
+      {
+        "i": "Div81pR",
+        "h": "fit-content",
+        "w": "100%",
+        "display": "none",
+        "static": false,
+        "minH": "100vh",
+        "position": "fixed"
+      },
+      {
+        "i": "Span42Uh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Divizz7"
+      },
+      {
+        "i": "Span42Uh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Divizz7"
+      },
+      {
+        "i": "Span42Uh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Divizz7"
+      },
+      {
+        "i": "Span42Uh",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "version": 171,
+  "DivtFrz": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Span44oX",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivtFrz",
+        "maxW": "none",
+        "y1": "40px",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph2qDo",
+        "display": "flex",
+        "parent": "DivtFrz",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "DivTWaw",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "DivZ5EB",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "DivXXCy",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Divl3h6",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Div4N6Y",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Diven8u",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Divsgj0",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Divu6XH",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Divre20",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "DivEhfR",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "DivWljK",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      },
+      {
+        "y": "0px",
+        "i": "Div4gzy",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivtFrz"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Diven8u"
+      },
+      {
+        "i": "DivTWaw"
+      },
+      {
+        "i": "DivZ5EB"
+      },
+      {
+        "i": "DivXXCy"
+      },
+      {
+        "i": "Divl3h6"
+      },
+      {
+        "i": "Div4N6Y"
+      },
+      {
+        "i": "Divsgj0"
+      },
+      {
+        "i": "Divu6XH"
+      },
+      {
+        "i": "Divre20"
+      },
+      {
+        "i": "DivEhfR"
+      },
+      {
+        "i": "DivWljK"
+      },
+      {
+        "i": "Div4gzy"
+      }
+    ],
+    "md": [
+      {
+        "i": "Diven8u"
+      },
+      {
+        "i": "DivTWaw"
+      },
+      {
+        "i": "DivZ5EB"
+      },
+      {
+        "i": "DivXXCy"
+      },
+      {
+        "i": "Divl3h6"
+      },
+      {
+        "i": "Div4N6Y"
+      },
+      {
+        "i": "Divsgj0"
+      },
+      {
+        "i": "Divu6XH"
+      },
+      {
+        "i": "Divre20"
+      },
+      {
+        "i": "DivEhfR"
+      },
+      {
+        "i": "DivWljK"
+      },
+      {
+        "i": "Div4gzy"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Diven8u"
+      },
+      {
+        "i": "DivTWaw"
+      },
+      {
+        "i": "DivZ5EB"
+      },
+      {
+        "i": "DivXXCy"
+      },
+      {
+        "i": "Divl3h6"
+      },
+      {
+        "i": "Div4N6Y"
+      },
+      {
+        "i": "Divsgj0"
+      },
+      {
+        "i": "Divu6XH"
+      },
+      {
+        "i": "Divre20"
+      },
+      {
+        "i": "DivEhfR"
+      },
+      {
+        "i": "DivWljK"
+      },
+      {
+        "i": "Div4gzy"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Diven8u"
+      },
+      {
+        "i": "DivTWaw"
+      },
+      {
+        "i": "DivZ5EB"
+      },
+      {
+        "i": "DivXXCy"
+      },
+      {
+        "i": "Divl3h6"
+      },
+      {
+        "i": "Div4N6Y"
+      },
+      {
+        "i": "Divsgj0"
+      },
+      {
+        "i": "Divu6XH"
+      },
+      {
+        "i": "Divre20"
+      },
+      {
+        "i": "DivEhfR"
+      },
+      {
+        "i": "DivWljK"
+      },
+      {
+        "i": "Div4gzy"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Diven8u"
+      },
+      {
+        "i": "DivTWaw"
+      },
+      {
+        "i": "DivZ5EB"
+      },
+      {
+        "i": "DivXXCy"
+      },
+      {
+        "i": "Divl3h6"
+      },
+      {
+        "i": "Div4N6Y"
+      },
+      {
+        "i": "Divsgj0"
+      },
+      {
+        "i": "Divu6XH"
+      },
+      {
+        "i": "Divre20"
+      },
+      {
+        "i": "DivEhfR"
+      },
+      {
+        "i": "DivWljK"
+      },
+      {
+        "i": "Div4gzy"
+      }
+    ]
+  },
+  "Diven8u": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphEpZE",
+        "display": "block",
+        "parent": "Diven8u",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivTWaw": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanQ809",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivTWaw",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphKIzd",
+        "display": "block",
+        "parent": "DivTWaw",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "Div80tZ",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivTWaw"
+      },
+      {
+        "y": "0px",
+        "i": "DivihMm",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivTWaw"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Div80tZ"
+      },
+      {
+        "i": "DivihMm"
+      }
+    ],
+    "md": [
+      {
+        "i": "Div80tZ"
+      },
+      {
+        "i": "DivihMm"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Div80tZ"
+      },
+      {
+        "i": "DivihMm"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Div80tZ"
+      },
+      {
+        "i": "DivihMm"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Div80tZ"
+      },
+      {
+        "i": "DivihMm"
+      }
+    ]
+  },
+  "Div80tZ": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphHM35",
+        "display": "block",
+        "parent": "Div80tZ",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphBin2",
+        "display": "block",
+        "parent": "Div80tZ",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivihMm": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphMDPM",
+        "display": "block",
+        "parent": "DivihMm",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphNX0O",
+        "display": "block",
+        "parent": "DivihMm",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivZ5EB": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanWE3Z",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivZ5EB",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphxUbg",
+        "display": "block",
+        "parent": "DivZ5EB",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "DivTsnJ",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivZ5EB"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivTsnJ"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivTsnJ"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivTsnJ"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivTsnJ"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivTsnJ"
+      }
+    ]
+  },
+  "DivTsnJ": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph9BFM",
+        "display": "block",
+        "parent": "DivTsnJ",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphsYFg",
+        "display": "block",
+        "parent": "DivTsnJ",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphHeQW",
+        "display": "block",
+        "parent": "DivTsnJ",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  },
+  "DivXXCy": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpaneyOA",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivXXCy",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphRD2w",
+        "display": "block",
+        "parent": "DivXXCy",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "Divoo3w",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivXXCy"
+      }
+    ],
+    "md": [
+      {
+        "i": "Divoo3w"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Divoo3w"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Divoo3w"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Divoo3w"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Divoo3w"
+      }
+    ]
+  },
+  "Divoo3w": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphF4m8",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph2bIX",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph9WAE",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraphkmxh",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphltuC",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphzthU",
+        "display": "block",
+        "parent": "Divoo3w",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  },
+  "Divl3h6": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanuoAA",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Divl3h6",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphlJz5",
+        "display": "block",
+        "parent": "Divl3h6",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "DivCTWU",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "Divl3h6"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivCTWU"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivCTWU"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivCTWU"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivCTWU"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivCTWU"
+      }
+    ]
+  },
+  "DivCTWU": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphAni4",
+        "display": "block",
+        "parent": "DivCTWU",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphYo5e",
+        "display": "block",
+        "parent": "DivCTWU",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph9S1S",
+        "display": "block",
+        "parent": "DivCTWU",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphDSVx",
+        "display": "block",
+        "parent": "DivCTWU",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  },
+  "Div4N6Y": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Spanf8Bs",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div4N6Y",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphwkFQ",
+        "display": "block",
+        "parent": "Div4N6Y",
+        "maxW": "none"
+      },
+      {
+        "y": "0px",
+        "i": "Div9MMr",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "Div4N6Y"
+      }
+    ],
+    "md": [
+      {
+        "i": "Div9MMr"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Div9MMr"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Div9MMr"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Div9MMr"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Div9MMr"
+      }
+    ]
+  },
+  "Div9MMr": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphhWAG",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphxWIw",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphdDUT",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphJEZ9",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphUiDl",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphN4AZ",
+        "display": "block",
+        "parent": "Div9MMr",
+        "maxW": "none",
+        "moved": true
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  },
+  "Divsgj0": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanrZll",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Divsgj0",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph8OQL",
+        "display": "block",
+        "parent": "Divsgj0",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Divu6XH": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanboEM",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Divu6XH",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph6f8v",
+        "display": "block",
+        "parent": "Divu6XH",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Divre20": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Spanhdtr",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Divre20",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "ParagraphBPBD",
+        "display": "block",
+        "parent": "Divre20",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivEhfR": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanBrze",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivEhfR",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraphs8v2",
+        "display": "block",
+        "parent": "DivEhfR",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivWljK": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanHx79",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivWljK",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraph897T",
+        "display": "block",
+        "parent": "DivWljK",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Div4gzy": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanhOMy",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div4gzy",
+        "maxW": "none"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Paragraphla6z",
+        "display": "block",
+        "parent": "Div4gzy",
+        "maxW": "none"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Section8A9Q": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "DivtFrz",
+        "x": "auto",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "Section8A9Q",
+        "maxW": "1000px",
+        "dragging": true,
+        "x1": "auto"
+      }
+    ],
+    "md": [],
+    "sm": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  },
+  "SectionGW4q": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "auto",
+        "y": "0px",
+        "i": "Containerm7aG",
+        "parent": "SectionGW4q",
+        "display": "flex",
+        "x1": "auto",
+        "y1": "0px",
+        "maxW": "1200px"
+      },
+      {
+        "w": "900%",
+        "h": "1px",
+        "x": "0px",
+        "y": "0px",
+        "i": "Div2Jn0",
+        "minH": "1px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "block",
+        "parent": "SectionGW4q",
+        "maxW": "1140px"
+      },
+      {
+        "y": "0px",
+        "i": "DivH2JT",
+        "x": "auto",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "flex",
+        "parent": "SectionGW4q",
+        "x1": "auto"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Containerm7aG"
+      },
+      {
+        "i": "Div2Jn0"
+      }
+    ],
+    "md": [
+      {
+        "i": "Containerm7aG"
+      },
+      {
+        "w": "100%",
+        "i": "Div2Jn0",
+        "maxW": "900px"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Containerm7aG"
+      },
+      {
+        "i": "Div2Jn0"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Containerm7aG"
+      },
+      {
+        "i": "Div2Jn0"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Containerm7aG"
+      },
+      {
+        "i": "Div2Jn0"
+      }
+    ]
+  },
+  "Divuora": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanKOCH",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Divuora"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanuleF",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Divuora"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Span9x7I",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Divuora"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanC7v1",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Divuora"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanlUPi",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Divuora"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanKOCH"
+      },
+      {
+        "i": "SpanuleF"
+      },
+      {
+        "i": "Span9x7I"
+      },
+      {
+        "i": "SpanC7v1"
+      },
+      {
+        "i": "SpanlUPi"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanKOCH"
+      },
+      {
+        "i": "SpanuleF"
+      },
+      {
+        "i": "Span9x7I"
+      },
+      {
+        "i": "SpanC7v1"
+      },
+      {
+        "i": "SpanlUPi"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanKOCH"
+      },
+      {
+        "i": "SpanuleF"
+      },
+      {
+        "i": "Span9x7I"
+      },
+      {
+        "i": "SpanC7v1"
+      },
+      {
+        "i": "SpanlUPi"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanKOCH"
+      },
+      {
+        "i": "SpanuleF"
+      },
+      {
+        "i": "Span9x7I"
+      },
+      {
+        "i": "SpanC7v1"
+      },
+      {
+        "i": "SpanlUPi"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanKOCH"
+      },
+      {
+        "i": "SpanuleF"
+      },
+      {
+        "i": "Span9x7I"
+      },
+      {
+        "i": "SpanC7v1"
+      },
+      {
+        "i": "SpanlUPi"
+      }
+    ]
+  },
+  "DivAE5g": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Divuora",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivAE5g"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "Divuora"
+      }
+    ],
+    "md": [
+      {
+        "i": "Divuora"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Divuora"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Divuora"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Divuora"
+      }
+    ]
+  },
+  "Div1ftp": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanI5e5",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Div1ftp"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Spanumn2",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Div1ftp"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpaniArg",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Div1ftp"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanpsXY",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "Div1ftp"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanI5e5"
+      },
+      {
+        "i": "SpanpsXY"
+      },
+      {
+        "i": "Spanumn2"
+      },
+      {
+        "i": "SpaniArg"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanI5e5"
+      },
+      {
+        "i": "SpanpsXY"
+      },
+      {
+        "i": "Spanumn2"
+      },
+      {
+        "i": "SpaniArg"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanI5e5"
+      },
+      {
+        "i": "SpanpsXY"
+      },
+      {
+        "i": "Spanumn2"
+      },
+      {
+        "i": "SpaniArg"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanI5e5"
+      },
+      {
+        "i": "SpanpsXY"
+      },
+      {
+        "i": "Spanumn2"
+      },
+      {
+        "i": "SpaniArg"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanI5e5"
+      },
+      {
+        "i": "SpanpsXY"
+      },
+      {
+        "i": "Spanumn2"
+      },
+      {
+        "i": "SpaniArg"
+      }
+    ]
+  },
+  "DivDmuv": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Div1ftp",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivDmuv"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "Div1ftp"
+      }
+    ],
+    "md": [
+      {
+        "i": "Div1ftp"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Div1ftp"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Div1ftp"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Div1ftp"
+      }
+    ]
+  },
+  "Div5m88": {
+    "lg": [
+      {
+        "w": "50%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivAE5g",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "Div5m88",
+        "y1": "0px"
+      },
+      {
+        "w": "50%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivDmuv",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "Div5m88",
+        "y1": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "DivAE5g"
+      },
+      {
+        "w": "100%",
+        "i": "DivDmuv"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivAE5g"
+      },
+      {
+        "i": "DivDmuv"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivAE5g"
+      },
+      {
+        "i": "DivDmuv"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivAE5g"
+      },
+      {
+        "i": "DivDmuv"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivAE5g"
+      },
+      {
+        "i": "DivDmuv"
+      }
+    ]
+  },
+  "Div1yUl": {
+    "lg": [
+      {
+        "x": "0px",
+        "x1": "0px",
+        "y1": "0px",
+        "y": "0px",
+        "w": "100%",
+        "i": "InputkH3y",
+        "h": "auto",
+        "display": "block",
+        "position": "relative",
+        "parent": "Div1yUl",
+        "dragging": true,
+        "maxW": "300px"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "ButtonQnz1",
+        "position": "relative",
+        "parent": "Div1yUl",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivrcMy": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanrHyB",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivrcMy",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "y": "0px",
+        "i": "Div1yUl",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivrcMy"
+      }
+    ],
+    "md": [
+      {
+        "i": "Div1yUl",
+        "w": "70%"
+      },
+      {
+        "i": "SpanrHyB",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Div1yUl"
+      },
+      {
+        "i": "SpanrHyB",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "sm": [
+      {
+        "i": "Div1yUl",
+        "w": "100%"
+      },
+      {
+        "i": "SpanrHyB"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Div1yUl"
+      },
+      {
+        "i": "SpanrHyB",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Div1yUl"
+      },
+      {
+        "i": "SpanrHyB",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "Containerm7aG": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "DivrcMy",
+        "x": "0px",
+        "h": "auto",
+        "w": "50%",
+        "display": "flex",
+        "parent": "Containerm7aG"
+      },
+      {
+        "w": "40%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Div5m88",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "Containerm7aG"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivrcMy"
+      },
+      {
+        "i": "Div5m88"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivrcMy",
+        "w": "100%"
+      },
+      {
+        "w": "100%",
+        "i": "Div5m88"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivrcMy"
+      },
+      {
+        "i": "Div5m88"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivrcMy"
+      },
+      {
+        "i": "Div5m88"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivrcMy"
+      },
+      {
+        "i": "Div5m88"
+      }
+    ]
+  },
+  "DivH2JT": {
+    "lg": [
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodex0zg",
+        "h": "fit-content",
+        "parent": "DivH2JT"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodeY8XV",
+        "h": "fit-content",
+        "parent": "DivH2JT"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodela9R",
+        "h": "fit-content",
+        "parent": "DivH2JT"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodevpUQ",
+        "h": "fit-content",
+        "parent": "DivH2JT"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodePhkT",
+        "h": "fit-content",
+        "parent": "DivH2JT"
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  }
+}

@@ -1,0 +1,4438 @@
+{
+  "components": {
+    "Global0007": {
+      "author": "Storylens",
+      "category": "global",
+      "context": [
+        "Homepage",
+        "something"
+      ],
+      "custom": false,
+      "name": "Global",
+      "client_id": "Global0007",
+      "type": "global",
+      "zIndex": 200,
+      "isStatic": true,
+      "component": null
+    },
+    "SpanL7Mp": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanL7Mp",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Our friendly team would love to hear from you.</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "rowGap": "20px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "textAlign": "center",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "Section4Xgn",
+      "component": null
+    },
+    "SpanXHea": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanXHea",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Contact us</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "columnGap": "0px",
+            "rowGap": "40px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "50px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "10px 0px 5px 0px",
+            "lineHeight": "60px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "textAlign": "left"
+          },
+          "mobile": {
+            "fontSize": "30px",
+            "lineHeight": "40px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "Section4Xgn",
+      "component": null
+    },
+    "SpanLwJW": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanLwJW",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Message</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "rowGap": "0px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "26px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "givenName": "Message",
+      "parent": "Sectioncb2k",
+      "component": null
+    },
+    "TextAreaX1KM": {
+      "type": "form",
+      "uniqueId": "TextAreaX1KM",
+      "author": "Storylens",
+      "isStatic": false,
+      "context": [
+        "Homepage",
+        "last"
+      ],
+      "category": "Forms",
+      "custom": "true",
+      "main": "UI/Input/TextArea.jsx",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "12px 16px 12px 16px",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-d)",
+            "backgroundColor": "#7f7f7f19",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px 8px 8px 8px "
+          }
+        },
+        "componentData": {
+          "placeholder": "Type your message....",
+          "fieldName": "LongText",
+          "fieldId": 39479
+        },
+        "placeholder": {
+          "global": {
+            "fontFamily": "Roboto",
+            "color": "#0000007f"
+          }
+        }
+      },
+      "thumbnail": {
+        "height": 136,
+        "src": "https://res.cloudinary.com/storylens/image/upload/v1622278744/static/textarea.svg",
+        "width": 274
+      },
+      "isListed": "true",
+      "name": "TextArea",
+      "zIndex": "15050",
+      "client_id": "TextAreaX1KM",
+      "givenName": "Message",
+      "parent": "Sectioncb2k",
+      "component": null,
+      "formElementType": "textarea",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParent"
+      ],
+      "hideElementSettingsMenu": [
+        "Input Settings",
+        "TextArea Settings"
+      ]
+    },
+    "Sectioncb2k": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Sectioncb2k",
+      "givenName": "Input 3",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "rowGap": "8px"
+          }
+        }
+      },
+      "zIndex": "15050",
+      "parent": "DivrgxD",
+      "component": null,
+      "isFormElementWrapper": true,
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ]
+    },
+    "SpanXz84": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanXz84",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Name</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "rowGap": "0px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "26px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "givenName": " first Name",
+      "parent": "SectionVKg1",
+      "component": null
+    },
+    "InputR1Oe": {
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "12px 16px 12px 12px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "26px",
+            "backgroundColor": "#7f7f7f19",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px 8px 8px 8px "
+          }
+        },
+        "componentData": {
+          "inputType": "text",
+          "placeholder": " ",
+          "fieldName": "Text",
+          "fieldId": 39480
+        },
+        "placeholder": {
+          "global": {
+            "fontFamily": "Kumbh Sans",
+            "color": "#0000007f"
+          }
+        }
+      },
+      "isListed": "true",
+      "category": "Forms",
+      "context": [
+        "Homepage",
+        "last"
+      ],
+      "isStatic": false,
+      "main": "UI/Input/Input.jsx",
+      "name": "Input",
+      "custom": "true",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/storylens/image/upload/v1622278740/static/input.svg",
+        "height": 50,
+        "width": 274
+      },
+      "type": "form",
+      "client_id": "InputR1Oe",
+      "givenName": "firstname text input",
+      "zIndex": "1",
+      "parent": "SectionVKg1",
+      "component": null,
+      "formElementType": "text",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParent"
+      ],
+      "hideElementSettingsMenu": [
+        "Input Settings"
+      ]
+    },
+    "SectionVKg1": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "SectionVKg1",
+      "givenName": "Input 1",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "rowGap": "8px"
+          }
+        }
+      },
+      "zIndex": "150",
+      "parent": "DivAnGe",
+      "component": null,
+      "isFormElementWrapper": true,
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ]
+    },
+    "DivAnGe": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivAnGe",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "flexDirection": "row",
+            "columnGap": "20px",
+            "rowGap": "0px"
+          }
+        }
+      },
+      "parent": "DivrgxD",
+      "component": null
+    },
+    "SpanBYaA": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanBYaA",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Email</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "rowGap": "0px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "26px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "givenName": "Email",
+      "parent": "SectionZJEP",
+      "component": null
+    },
+    "InputNtjO": {
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "12px 16px 12px 12px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "color": "var(--vId-color-token-d)",
+            "lineHeight": "26px",
+            "backgroundColor": "#7f7f7f19",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px 8px 8px 8px "
+          }
+        },
+        "componentData": {
+          "inputType": "email",
+          "placeholder": " ",
+          "fieldName": "Email",
+          "fieldId": 39481
+        },
+        "placeholder": {
+          "global": {
+            "fontFamily": "Kumbh Sans",
+            "color": "#0000007f"
+          }
+        }
+      },
+      "isListed": "true",
+      "category": "Forms",
+      "context": [
+        "Homepage",
+        "last"
+      ],
+      "isStatic": false,
+      "main": "UI/Input/Input.jsx",
+      "name": "Input",
+      "custom": "true",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/storylens/image/upload/v1622278740/static/input.svg",
+        "height": 50,
+        "width": 274
+      },
+      "type": "form",
+      "client_id": "InputNtjO",
+      "givenName": "Email input",
+      "zIndex": "1",
+      "parent": "SectionZJEP",
+      "component": null,
+      "formElementType": "email",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParent"
+      ],
+      "hideElementSettingsMenu": [
+        "Input Settings"
+      ]
+    },
+    "SectionZJEP": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "SectionZJEP",
+      "givenName": "Input 2",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "rowGap": "8px"
+          }
+        }
+      },
+      "zIndex": "150",
+      "parent": "DivIx0x",
+      "component": null,
+      "isFormElementWrapper": true,
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ]
+    },
+    "DivIx0x": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivIx0x",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Section",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "flexDirection": "row",
+            "columnGap": "20px",
+            "rowGap": "0px"
+          }
+        }
+      },
+      "parent": "DivrgxD",
+      "component": null
+    },
+    "DivrgxD": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivrgxD",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "form block",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "50px 0px 0px 0px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "20px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        },
+        "componentData": {
+          "events": {
+            "onSubmit": {
+              "cd_event_921eb4e5-5e2a-46b8-8f9f-70f269ddc759": [
+                "cd_fn_7a383feb-d1ae-4173-861c-2a3712162799"
+              ]
+            }
+          }
+        }
+      },
+      "parent": "Section4Xgn",
+      "component": null
+    },
+    "Section4Xgn": {
+      "name": "Form",
+      "type": "form",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Section4Xgn",
+      "givenName": "Form",
+      "parent": "Section1Jb6",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "flexDirection": "column",
+            "alignItems": "stretch",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "32px 0px 32px 0px",
+            "justifyContent": "center",
+            "alignItems": "center"
+          }
+        },
+        "componentData": {
+          "tagName": "form",
+          "formName": "contact"
+        }
+      },
+      "component": null,
+      "updatedFrom": [
+        "legacyFormElement"
+      ],
+      "componentType": "form-component-v1",
+      "settingsRenderer": "Builder/ElementSettingsRenderer/form-component-v1.jsx"
+    },
+    "Section1Jb6": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Section1Jb6",
+      "givenName": "right content",
+      "parent": "SectionLZ7L",
+      "zIndex": "1",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "alignItems": "stretch",
+            "justifyContent": "flex-start"
+          },
+          "mobile": {
+            "flexDirection": "column"
+          }
+        }
+      },
+      "component": null
+    },
+    "SectionLZ7L": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "SectionLZ7L",
+      "givenName": "content",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 16px 50px 16px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "stretch",
+            "columnGap": "50px"
+          },
+          "tablet": {
+            "padding": "0px 16px 0px 16px",
+            "flexWrap": "wrap",
+            "justifyContent": "center",
+            "alignItems": "center",
+            "rowGap": "50px"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "flexDirection": "column",
+            "rowGap": "30px"
+          }
+        }
+      },
+      "zIndex": "1",
+      "component": null,
+      "parent": "DivkE8H"
+    },
+    "DivkE8H": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivkE8H",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "contact wrap",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "100px 16px 100px 16px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "backgroundColor": "var(--vId-color-token-c)",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "mobile": {
+            "padding": "60px 16px 60px 16px"
+          }
+        },
+        "componentData": {
+          "aiPromptMeta": {
+            "sectionTitle": "Contact Section"
+          }
+        }
+      },
+      "component": null
+    },
+    "ButtonNQFw": {
+      "category": "Buttons",
+      "context": [
+        "Homepage",
+        "twofoot"
+      ],
+      "custom": "true",
+      "main": "UI/Button/index.js",
+      "name": "Button",
+      "type": "button",
+      "isStatic": false,
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 30px 10px 30px",
+            "backgroundColor": "var(--vId-color-token-a)",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderStyle": "groove groove groove groove",
+            "borderColor": "var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a)",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "letterSpacing": "0px",
+            "lineHeight": "28px"
+          }
+        },
+        "componentData": {
+          "elementType": "p",
+          "children": "<p>Submit</p>",
+          "events": {
+            "onClick": {
+              "cd_event_08e80d4e-e94b-4bae-ab2c-f16bb89f652d": [
+                "cd_fn_53907adb-a568-4a62-8216-5c033ecbdf9d"
+              ]
+            }
+          },
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "hover": {
+          "global": {
+            "backgroundColor": "#000000",
+            "borderWidth": "1px 1px 1px 1px ",
+            "borderColor": "#000000 #000000 #000000 #000000 ",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1620120925/storylens-dev/static/_1620120925_70331.png",
+        "width": 138,
+        "height": 48
+      },
+      "isListed": "true",
+      "client_id": "ButtonNQFw",
+      "givenName": "Button",
+      "parent": "DivrgxD",
+      "formElementType": "submit",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ],
+      "executableInternalFunctions": {
+        "onClick": [
+          "onSubmitForm"
+        ]
+      },
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "component": null
+    },
+    "HTMLCodepCW4": {
+      "uniqueId": "HTMLCodepCW4",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodepCW4",
+      "givenName": "Google Maps Embed",
+      "componentType": "googlemap-embed-v1",
+      "hideElementSettingsMenu": [
+        "HTML Embed"
+      ],
+      "settingsRenderer": "Builder/ElementSettingsRenderer/gmap-embed-v1.jsx",
+      "props": {
+        "componentData": {
+          "htmlCode": "<iframe width=\"100%\" height=\"100%\" src=\"https://www.google.com/maps/embed/v1/place?key=AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao&q=us&zoom=16&maptype=roadmap\" style=\"border:0\" loading=\"lazy\" allowfullscreen></iframe>",
+          "gmapEmbed": {
+            "zoom": 16,
+            "draggable": true,
+            "scrollZoom": false,
+            "marker": false,
+            "mapType": "roadmap"
+          }
+        }
+      },
+      "parent": "SectionLZ7L",
+      "component": null
+    },
+    "SpanOnLX": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanOnLX",
+      "props": {
+        "componentData": {
+          "children": "<p>Designed with <a href=\"https://codedesign.ai/\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>Codedesig</strong></a><strong>n.ai</strong></p>"
+        },
+        "componentStyle": {
+          "global": {
+            "columnGap": "32px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "color": "#ffffffbf",
+            "letterSpacing": "0px",
+            "lineHeight": "26px",
+            "padding": "0px 0px 0px 0px",
+            "textAlign": "left",
+            "opacity": "100%"
+          },
+          "mobile": {
+            "fontSize": "16px",
+            "lineHeight": "26px"
+          }
+        }
+      },
+      "givenName": "copyright",
+      "zIndex": "1",
+      "parent": "SectionXrHN",
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      },
+      "component": null
+    },
+    "SectionXrHN": {
+      "name": "Section",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "SectionXrHN",
+      "component": null,
+      "givenName": "Footer",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "100px 16px 30px 16px",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "16px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          },
+          "tablet": {
+            "padding": "50px 16px 16px 16px"
+          },
+          "mobile": {
+            "padding": "16px 16px 16px 16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN",
+        "clientIdMap": {
+          "SectionYVpH": "SectionXrHN",
+          "SpanSFK2": "Span7nIR",
+          "SpanbqG5": "SpantFaX",
+          "DivhZzF": "DivTjRX",
+          "DivrSEQ": "DivkgTQ",
+          "Span8WcH": "SpanGDPs",
+          "SpanD6fh": "SpanDiOF",
+          "SpanLitx": "SpanDPfi",
+          "Span3xU3": "SpanlAgD",
+          "DivJTa3": "DivDBsR",
+          "DivyR94": "DivyAM4",
+          "DivO77E": "DivVqr0",
+          "ButtonyyOq": "ButtonRc8K",
+          "DivS82E": "DivJmlD",
+          "DivEv0t": "DivXR88",
+          "ContainerWY5U": "ContainerYpta",
+          "Div8KBX": "DivKJxK",
+          "SpanmQS1": "SpanWsYr",
+          "SpanoSxm": "SpanGjRZ",
+          "SpankMQs": "Spanz2A5",
+          "HTMLCodeiqxI": "HTMLCode5zuu",
+          "HTMLCodeEGe1": "HTMLCodes9MT",
+          "HTMLCoderBX6": "HTMLCode1JMC",
+          "HTMLCode7cIw": "HTMLCodeRFdN",
+          "HTMLCodefSDN": "HTMLCode8C5O",
+          "DivXuUh": "DivitSf",
+          "SpanveHk": "Span0dl0",
+          "InputpHFV": "Inputv6iM"
+        },
+        "linkedComponentMetaId": "linkedSectionYVpH"
+      }
+    },
+    "Span7nIR": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span7nIR",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Menu</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "lineHeight": "30px",
+            "padding": "0px 0px 10px 0px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "DivTjRX",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpantFaX": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpantFaX",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Home</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Home",
+      "parent": "DivTjRX",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivTjRX": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivTjRX",
+      "component": null,
+      "givenName": "Div block",
+      "parent": "DivkgTQ",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "alignItems": "flex-start",
+            "rowGap": "10px"
+          },
+          "mobile": {
+            "alignItems": "center"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivkgTQ": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivkgTQ",
+      "component": null,
+      "givenName": "menu block",
+      "parent": "DivVqr0",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 20px 0px 20px",
+            "justifyContent": "flex-start",
+            "rowGap": "10px"
+          },
+          "tablet": {
+            "justifyContent": "center",
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px"
+          }
+        }
+      },
+      "zIndex": 50,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanGDPs": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanGDPs",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Address</p>"
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "20px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "lineHeight": "30px",
+            "padding": "0px 0px 10px 0px"
+          }
+        }
+      },
+      "givenName": "Text",
+      "parent": "DivDBsR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanDiOF": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanDiOF",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>123 Main Street, Atlanta, GA 30303 </p> ",
+          "anchor": {
+            "linkType": "tel:",
+            "url": "tel:0000000000"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company address"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          },
+          "mobile": {
+            "textAlign": "center"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Address",
+      "parent": "DivDBsR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanDPfi": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanDPfi",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>support@northgeorgiabank.com </p> ",
+          "anchor": {
+            "linkType": "mailto:",
+            "url": "mailto:example@email.com"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company email address"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "alignItems": "stretch",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "email",
+      "parent": "DivDBsR",
+      "zIndex": 50,
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanlAgD": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanlAgD",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>555-123-4567 </p> ",
+          "anchor": {
+            "linkType": "tel:",
+            "url": "tel:0000000000"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "company phone number"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "number",
+      "parent": "DivDBsR",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivDBsR": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivDBsR",
+      "component": null,
+      "givenName": "adress",
+      "parent": "DivyAM4",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "flexDirection": "column",
+            "alignItems": "flex-start",
+            "rowGap": "10px"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "alignItems": "center"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivyAM4": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivyAM4",
+      "component": null,
+      "givenName": "address block",
+      "parent": "DivVqr0",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "0px 20px 0px 20px",
+            "flexDirection": "column",
+            "justifyContent": "space-between",
+            "rowGap": "20px"
+          },
+          "tablet": {
+            "alignItems": "center"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "32px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivVqr0": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivVqr0",
+      "component": null,
+      "givenName": "right content",
+      "parent": "ContainerYpta",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "justifyContent": "space-between"
+          },
+          "tablet": {
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "20px"
+          },
+          "mobile": {
+            "flexDirection": "column",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "ButtonRc8K": {
+      "category": "Buttons",
+      "context": [
+        "Homepage",
+        "twofoot"
+      ],
+      "custom": "true",
+      "main": "UI/Button/index.js",
+      "name": "Button",
+      "type": "button",
+      "isStatic": false,
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 30px 10px 30px",
+            "backgroundColor": "var(--vId-color-token-a)",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderStyle": "groove groove groove groove",
+            "borderColor": "var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a) var(--vId-color-token-a)",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "letterSpacing": "0px",
+            "lineHeight": "28px"
+          }
+        },
+        "componentData": {
+          "elementType": "p",
+          "children": "<p>Contact Us</p>",
+          "events": {
+            "onClick": {
+              "cd_event_08e80d4e-e94b-4bae-ab2c-f16bb89f652d": [
+                "cd_fn_53907adb-a568-4a62-8216-5c033ecbdf9d"
+              ]
+            }
+          },
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "hover": {
+          "global": {
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderColor": "var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b)",
+            "color": "#ffffff",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderStyle": "groove groove groove groove"
+          }
+        }
+      },
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1620120925/storylens-dev/static/_1620120925_70331.png",
+        "width": 138,
+        "height": 48
+      },
+      "isListed": "true",
+      "client_id": "ButtonRc8K",
+      "givenName": "Button",
+      "parent": "DivJmlD",
+      "formElementType": "submit",
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParentDifferentType"
+      ],
+      "executableInternalFunctions": {
+        "onClick": [
+          "onSubmitForm"
+        ]
+      },
+      "builderAttributes": {
+        "data-layerView-to-block": true
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivJmlD": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivJmlD",
+      "name": "Form",
+      "isListed": "true",
+      "custom": "true",
+      "type": "form",
+      "givenName": "contct block",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "backgroundColor": "#ffffff",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "borderRadius": "8px 8px 8px 8px "
+          },
+          "tablet": {
+            "padding": "15px 15px 15px 15px"
+          },
+          "mobile": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "rowGap": "10px"
+          }
+        },
+        "componentData": {
+          "tagName": "form",
+          "formName": "subscribe"
+        }
+      },
+      "component": null,
+      "parent": "DivXR88",
+      "updatedFrom": [
+        "legacyFormElement"
+      ],
+      "componentType": "form-component-v1",
+      "settingsRenderer": "Builder/ElementSettingsRenderer/form-component-v1.jsx",
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivXR88": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivXR88",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "left content",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "justifyContent": "space-between",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "30px"
+          },
+          "mobile": {
+            "padding": "0px 0px 0px 0px",
+            "alignItems": "center",
+            "rowGap": "20px"
+          }
+        }
+      },
+      "component": null,
+      "parent": "ContainerYpta",
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "ContainerYpta": {
+      "name": "Container",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "ContainerYpta",
+      "component": null,
+      "classes": [
+        "container"
+      ],
+      "givenName": "Container block",
+      "parent": "SectionXrHN",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "16px 0px 16px 0px",
+            "justifyContent": "space-between",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "flexDirection": "column",
+            "flexWrap": "nowrap",
+            "alignItems": "center",
+            "rowGap": "16px"
+          },
+          "mobile": {
+            "padding": "30px 0px 16px 0px",
+            "flexDirection": "column",
+            "alignItems": "center",
+            "rowGap": "16px"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivKJxK": {
+      "name": "Div",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "DivKJxK",
+      "component": null,
+      "givenName": "Div block",
+      "parent": "SectionXrHN",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "backgroundColor": "#ccc"
+          }
+        }
+      },
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanWsYr": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanWsYr",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Contact</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "Contact",
+      "parent": "DivTjRX",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "SpanGjRZ": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanGjRZ",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>Service</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "service",
+            "url": "service"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "service",
+      "parent": "DivTjRX",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "Spanz2A5": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Spanz2A5",
+      "classes": [
+        "cd-paragraph-clean"
+      ],
+      "props": {
+        "componentData": {
+          "children": "<p>About</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "about",
+            "url": "about"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "300",
+            "color": "#ffffffe5",
+            "lineHeight": "28px"
+          }
+        },
+        "hover": {
+          "global": {
+            "color": "var(--vId-color-token-a)"
+          }
+        }
+      },
+      "givenName": "about",
+      "parent": "DivTjRX",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "HTMLCode5zuu": {
+      "uniqueId": "HTMLCode5zuu",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCode5zuu",
+      "givenName": "HTML Code",
+      "parent": "DivitSf",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M19.254 2C15.312 2 13 4.082 13 8.826V13H8v5h5v12h5V18h4l1-5h-5V9.672C18 7.885 18.583 7 20.26 7H23V2.205C22.526 2.141 21.145 2 19.254 2\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.facebook.com/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            },
+            "backgroundColor": "#00000000"
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "HTMLCodes9MT": {
+      "uniqueId": "HTMLCodes9MT",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodes9MT",
+      "givenName": "HTML Code",
+      "parent": "DivitSf",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M16 6c-3.766 0-7.094.39-9.125.688c-1.68.246-3.035 1.511-3.344 3.187C3.27 11.301 3 13.387 3 16s.27 4.7.531 6.125c.309 1.676 1.664 2.945 3.344 3.188c2.04.296 5.379.687 9.125.687c3.746 0 7.086-.39 9.125-.688c1.68-.242 3.035-1.511 3.344-3.187c.261-1.43.531-3.52.531-6.125s-.266-4.695-.531-6.125c-.309-1.676-1.664-2.941-3.344-3.188C23.094 6.391 19.765 6 16 6m0 2c3.633 0 6.879.371 8.844.656A1.966 1.966 0 0 1 26.5 10.25c.242 1.32.5 3.277.5 5.75c0 2.469-.258 4.43-.5 5.75a1.957 1.957 0 0 1-1.656 1.594C22.87 23.629 19.609 24 16 24c-3.61 0-6.875-.371-8.844-.656A1.962 1.962 0 0 1 5.5 21.75C5.258 20.43 5 18.477 5 16c0-2.48.258-4.43.5-5.75a1.962 1.962 0 0 1 1.656-1.594C9.117 8.371 12.367 8 16 8m-3 2.281V21.72l1.5-.844l7-4L23 16l-1.5-.875l-7-4zm2 3.438L18.969 16L15 18.281z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.youtube.com/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "HTMLCode1JMC": {
+      "uniqueId": "HTMLCode1JMC",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCode1JMC",
+      "givenName": "HTML Code",
+      "parent": "DivitSf",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M11.469 5C7.918 5 5 7.914 5 11.469v9.062C5 24.082 7.914 27 11.469 27h9.062C24.082 27 27 24.086 27 20.531V11.47C27 7.918 24.086 5 20.531 5zm0 2h9.062A4.463 4.463 0 0 1 25 11.469v9.062A4.463 4.463 0 0 1 20.531 25H11.47A4.463 4.463 0 0 1 7 20.531V11.47A4.463 4.463 0 0 1 11.469 7m10.437 2.188a.902.902 0 0 0-.906.906c0 .504.402.906.906.906a.902.902 0 0 0 .907-.906a.902.902 0 0 0-.907-.906M16 10c-3.3 0-6 2.7-6 6s2.7 6 6 6s6-2.7 6-6s-2.7-6-6-6m0 2c2.223 0 4 1.777 4 4s-1.777 4-4 4s-4-1.777-4-4s1.777-4 4-4\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.instagram.com/accounts/login/",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "HTMLCodeRFdN": {
+      "uniqueId": "HTMLCodeRFdN",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCodeRFdN",
+      "givenName": "HTML Code",
+      "parent": "DivitSf",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M8.643 4A2.641 2.641 0 0 0 6 6.64C6 8.1 7.183 9.31 8.64 9.31c1.459 0 2.643-1.21 2.643-2.668A2.64 2.64 0 0 0 8.643 4m12.892 7c-2.219 0-3.488 1.16-4.098 2.314h-.064v-2.003H13V26h4.557v-7.271c0-1.916.144-3.768 2.515-3.768c2.337 0 2.371 2.185 2.371 3.889V26H27v-8.068C27 13.984 26.151 11 21.535 11m-15.172.31V26h4.56V11.31z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://www.linkedin.com/login",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "HTMLCode8C5O": {
+      "uniqueId": "HTMLCode8C5O",
+      "author": "Storylens",
+      "isListed": "true",
+      "isStatic": false,
+      "name": "HTMLCode",
+      "main": "UI/HTMLCode/index.jsx",
+      "type": "component",
+      "category": "Text",
+      "client_id": "HTMLCode8C5O",
+      "givenName": "HTML Code",
+      "parent": "DivitSf",
+      "props": {
+        "componentData": {
+          "htmlCode": "<svg width=\"auto\" height=\"auto\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path fill=\"#ffffff\" d=\"M28 8.559a9.813 9.813 0 0 1-2.828.773a4.94 4.94 0 0 0 2.164-2.723a9.92 9.92 0 0 1-3.125 1.196a4.924 4.924 0 0 0-8.52 3.367c0 .387.043.762.13 1.121A13.957 13.957 0 0 1 5.67 7.148a4.885 4.885 0 0 0-.667 2.477c0 1.707.867 3.215 2.191 4.098a4.895 4.895 0 0 1-2.23-.618v.063a4.922 4.922 0 0 0 3.95 4.828a4.902 4.902 0 0 1-2.224.086a4.932 4.932 0 0 0 4.598 3.422A9.875 9.875 0 0 1 4 23.539a13.924 13.924 0 0 0 7.547 2.215c9.058 0 14.012-7.504 14.012-14.012c0-.21-.008-.426-.016-.637A10.085 10.085 0 0 0 28 8.56z\"/>\n</svg>",
+          "anchor": {
+            "linkType": "https://",
+            "url": "https://twitter.com/i/flow/login",
+            "target": "on"
+          }
+        },
+        "hover": {
+          "global": {
+            "_custom": {
+              "-ms-transform": "scale(1)",
+              "-webkit-transform": "scale(1)",
+              "transform": "scale(1.05)"
+            }
+          }
+        }
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "DivitSf": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivitSf",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "social",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "row",
+            "columnGap": "30px",
+            "rowGap": "0px"
+          },
+          "mobile": {
+            "columnGap": "20px"
+          }
+        }
+      },
+      "parent": "SectionXrHN",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "Span0dl0": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span0dl0",
+      "props": {
+        "componentData": {
+          "children": "<p>North Georgia Bank </p> ",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Name for the brand",
+            "wordcount": "1-2 words",
+            "wordlimit": "2"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "30px",
+            "fontWeight": "600",
+            "color": "#ffffffff",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "40px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "DivXR88",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "Inputv6iM": {
+      "formElementType": "email",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "12px 16px 12px 16px",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "16px",
+            "color": "#000000",
+            "lineHeight": "24px",
+            "backgroundColor": "#ffffff",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "border": "1px solid #cccccc",
+            "borderRadius": "8px 8px 8px 8px",
+            "borderWidth": "0px 0px 0px 0px",
+            "borderStyle": "none none none none",
+            "borderColor": "transparent transparent transparent transparent",
+            "boxShadow": "0px 1px 2px 0px #0000000c"
+          }
+        },
+        "componentData": {
+          "fieldName": "Email",
+          "inputType": "email",
+          "placeholder": "Do you have any questions?",
+          "properties": {
+            "required": "true",
+            "pattern": "^[\\w.%+-]+@[\\w.-]+\\.[a-zA-Z]{2,}$"
+          }
+        },
+        "placeholder": {
+          "global": {
+            "color": "#667085"
+          }
+        }
+      },
+      "isListed": "true",
+      "category": "Forms",
+      "context": [
+        "Homepage",
+        "last"
+      ],
+      "isStatic": false,
+      "main": "UI/Input/Input.jsx",
+      "name": "Input",
+      "custom": "true",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/storylens/image/upload/v1622278740/static/input.svg",
+        "height": 50,
+        "width": 274
+      },
+      "disabledBuilderFunctions": [
+        "copy",
+        "changeParent"
+      ],
+      "hideElementSettingsMenu": [
+        "Input Settings"
+      ],
+      "type": "form",
+      "client_id": "Inputv6iM",
+      "givenName": "Field - First Name",
+      "zIndex": "1",
+      "parent": "DivJmlD",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "SectionXrHN"
+      }
+    },
+    "Divudlr": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Divudlr",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "Header wrap",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "backgroundColor": "var(--vId-color-token-c)",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        }
+      },
+      "component": null,
+      "zIndex": 1000,
+      "linkedProps": {
+        "instanceId": "Divudlr",
+        "clientIdMap": {
+          "DivDsse": "Divudlr",
+          "Fonts7S7a": "Fonts5tyQ",
+          "DivqPrD": "Div9lfS",
+          "SpansvLf": "SpanEfif",
+          "FontsDYNc": "FontsZyf1",
+          "DivpDT6": "DivmH18",
+          "Buttonn3ZI": "Button2JZx",
+          "SpanbPKm": "Span9awK",
+          "Span9dXT": "Span5LaG",
+          "SpanQjqO": "SpanMt39",
+          "Divdpyj": "Div9aCb",
+          "ContainerXCf4": "Container92bx",
+          "SpaneNVr": "SpanTHMX"
+        },
+        "linkedComponentMetaId": "linkedDivDsse"
+      }
+    },
+    "Fonts5tyQ": {
+      "custom": "true",
+      "tags": [
+        "font"
+      ],
+      "category": "Icons",
+      "name": "Fonts",
+      "isListed": "true",
+      "type": "component",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1619445497/storylens-dev/static/_1619445498_34786.png",
+        "width": 61,
+        "height": 58
+      },
+      "context": [
+        "Homepage",
+        "home"
+      ],
+      "isStatic": false,
+      "main": "UI/Fonts/index.jsx",
+      "props": {
+        "componentData": {
+          "font": "fab fa-fonticons-fi",
+          "icon": "fas fa-bars"
+        },
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "color": "var(--vId-color-token-d)",
+            "fontSize": "22px"
+          }
+        }
+      },
+      "client_id": "Fonts5tyQ",
+      "givenName": "Icon",
+      "parent": "Div9lfS",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Div9lfS": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div9lfS",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "hamberger",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          }
+        },
+        "componentData": {
+          "linkAction": {
+            "action-c97c5144-2813-40a2-935b-3a75f1db91e9": {
+              "actionId": "action-c97c5144-2813-40a2-935b-3a75f1db91e9",
+              "titleType": "onClick",
+              "actionType": "onClick",
+              "selectedUpdateOption": "showElement",
+              "targetElementId": "Div9aCb",
+              "cssCode": "display:flex;",
+              "toggleBehaviour": false
+            }
+          }
+        }
+      },
+      "parent": "Container92bx",
+      "component": null,
+      "executableInternalFunctions": {
+        "onClick": [
+          "onLinkClickAction"
+        ]
+      },
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "SpanEfif": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanEfif",
+      "props": {
+        "componentData": {
+          "children": "<p>Home</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "FontsZyf1": {
+      "custom": "true",
+      "tags": [
+        "font"
+      ],
+      "category": "Icons",
+      "name": "Fonts",
+      "isListed": "true",
+      "type": "component",
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1619445497/storylens-dev/static/_1619445498_34786.png",
+        "width": 61,
+        "height": 58
+      },
+      "context": [
+        "Homepage",
+        "home"
+      ],
+      "isStatic": false,
+      "main": "UI/Fonts/index.jsx",
+      "props": {
+        "componentData": {
+          "font": "fab fa-fonticons-fi",
+          "icon": "fas fa-times",
+          "linkAction": {
+            "action-1f70c54b-681e-4a07-b839-4acd8747f5cb": {
+              "actionId": "action-1f70c54b-681e-4a07-b839-4acd8747f5cb",
+              "titleType": "onClick",
+              "actionType": "onClick",
+              "selectedUpdateOption": "hideElement",
+              "targetElementId": "Div9aCb",
+              "cssCode": "display:none;",
+              "toggleBehaviour": false
+            }
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "padding": "0px 0px 0px 0px",
+            "color": "#ffffff",
+            "textAlign": "left",
+            "fontSize": "22px"
+          },
+          "mobile": {
+            "textAlign": "right"
+          }
+        }
+      },
+      "client_id": "FontsZyf1",
+      "givenName": "Icon",
+      "parent": "DivmH18",
+      "executableInternalFunctions": {
+        "onClick": [
+          "onLinkClickAction"
+        ]
+      },
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "DivmH18": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "DivmH18",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "close",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "column",
+            "columnGap": "0px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "alignItems": "flex-end"
+          },
+          "mobile": {
+            "alignItems": "flex-end"
+          }
+        }
+      },
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Button2JZx": {
+      "category": "Buttons",
+      "context": [
+        "Homepage",
+        "twofoot"
+      ],
+      "custom": "true",
+      "main": "UI/Button/index.js",
+      "name": "Button",
+      "type": "button",
+      "isStatic": false,
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 30px 10px 30px",
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderRadius": "10px 10px 10px 10px",
+            "borderWidth": "1px 1px 1px 1px",
+            "borderStyle": "groove groove groove groove",
+            "borderColor": "var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b) var(--vId-color-token-b)",
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "#ffffff",
+            "letterSpacing": "0px",
+            "lineHeight": "28px"
+          }
+        },
+        "componentData": {
+          "elementType": "p",
+          "children": "<p>Start Banking </p> ",
+          "events": {
+            "onClick": {
+              "cd_event_08e80d4e-e94b-4bae-ab2c-f16bb89f652d": [
+                "cd_fn_53907adb-a568-4a62-8216-5c033ecbdf9d"
+              ]
+            }
+          },
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Header CTA Button",
+            "wordcount": "1-3 words",
+            "wordlimit": "3"
+          }
+        },
+        "hover": {
+          "global": {
+            "backgroundColor": "var(--vId-color-token-b)",
+            "borderWidth": "1px 1px 1px 1px ",
+            "borderColor": "#000000 #000000 #000000 #000000 ",
+            "color": "#ffffff"
+          }
+        }
+      },
+      "thumbnail": {
+        "src": "https://res.cloudinary.com/lensbird/q_auto/v1620120925/storylens-dev/static/_1620120925_70331.png",
+        "width": 138,
+        "height": 48
+      },
+      "isListed": "true",
+      "client_id": "Button2JZx",
+      "givenName": "Button",
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Span9awK": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span9awK",
+      "props": {
+        "componentData": {
+          "children": "<p>Contact</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "contact",
+            "url": "contact"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "contact",
+      "zIndex": "1",
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Span5LaG": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "Span5LaG",
+      "props": {
+        "componentData": {
+          "children": "<p>Service</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "service",
+            "url": "service"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "service",
+      "zIndex": "1",
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "SpanMt39": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanMt39",
+      "props": {
+        "componentData": {
+          "children": "<p>About</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "about",
+            "url": "about"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "18px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "28px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "#ffffff"
+          },
+          "mobile": {
+            "color": "#ffffff"
+          }
+        },
+        "hover": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "color": "var(--vId-color-token-a)",
+            "borderWidth": "0px 0px 0px 0px ",
+            "borderStyle": "none none solid none ",
+            "borderColor": "transparent transparent #00000000 transparent "
+          }
+        }
+      },
+      "givenName": "about",
+      "zIndex": "1",
+      "parent": "Div9aCb",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Div9aCb": {
+      "main": "UI/GridLayoutChild/index.js",
+      "category": "blocks",
+      "client_id": "Div9aCb",
+      "name": "Div",
+      "isListed": "true",
+      "custom": "true",
+      "type": "block",
+      "givenName": "headerlinks",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 10px 10px 10px",
+            "flexDirection": "row",
+            "justifyContent": "space-around",
+            "alignItems": "center",
+            "columnGap": "32px",
+            "rowGap": "0px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)"
+          },
+          "tablet": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "columnGap": "0px",
+            "rowGap": "20px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          },
+          "mobile": {
+            "padding": "20px 20px 20px 20px",
+            "flexDirection": "column",
+            "justifyContent": "flex-start",
+            "rowGap": "20px",
+            "backgroundColor": "var(--vId-color-token-b)"
+          }
+        }
+      },
+      "parent": "Container92bx",
+      "zIndex": "3000",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "Container92bx": {
+      "name": "Container",
+      "type": "block",
+      "category": "blocks",
+      "custom": "true",
+      "main": "UI/GridLayoutChild/index.js",
+      "isListed": "true",
+      "client_id": "Container92bx",
+      "givenName": "heade block",
+      "props": {
+        "componentStyle": {
+          "global": {
+            "padding": "10px 0px 10px 0px",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "alignItems": "center",
+            "backgroundColor": "#00000000",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "borderRadius": "0px 30px 0px 0px "
+          },
+          "tablet": {
+            "padding": "0px 16px 0px 16px",
+            "flexDirection": "row-reverse",
+            "flexWrap": "nowrap",
+            "justifyContent": "space-between"
+          },
+          "mobile": {
+            "padding": "0px 6px 0px 6px",
+            "flexDirection": "row-reverse",
+            "flexWrap": "wrap",
+            "justifyContent": "space-between",
+            "alignItems": "center"
+          }
+        }
+      },
+      "component": null,
+      "parent": "Divudlr",
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    },
+    "SpanTHMX": {
+      "name": "Span",
+      "type": "text",
+      "category": "Text",
+      "custom": "true",
+      "main": "UI/Text/index.jsx",
+      "isListed": "true",
+      "client_id": "SpanTHMX",
+      "props": {
+        "componentData": {
+          "children": "<p>North Georgia Bank</p>",
+          "anchor": {
+            "linkType": "page",
+            "pageBase": "home",
+            "url": "home"
+          },
+          "aiPromptMeta": {
+            "type": "text",
+            "title": "Name for the brand",
+            "wordcount": "1-2 words",
+            "wordlimit": "2"
+          }
+        },
+        "componentStyle": {
+          "global": {
+            "fontFamily": "var(--vId-font-token-a)",
+            "fontSize": "30px",
+            "fontWeight": "600",
+            "color": "var(--vId-color-token-d)",
+            "padding": "0px 0px 0px 0px",
+            "letterSpacing": "0px",
+            "lineHeight": "40px",
+            "transform": "rotate(0deg) scale(1) translateX(0px) translateY(0px) translateZ(0px)",
+            "opacity": "100%"
+          },
+          "tablet": {
+            "color": "var(--vId-color-token-d)"
+          },
+          "mobile": {
+            "color": "var(--vId-color-token-d)"
+          }
+        }
+      },
+      "givenName": "home",
+      "zIndex": "1",
+      "parent": "Container92bx",
+      "component": null,
+      "linkedProps": {
+        "instanceId": "Divudlr"
+      }
+    }
+  },
+  "layouts": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "Divudlr",
+        "x": "32auto",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "auto",
+        "maxW": "1980px",
+        "moved": true
+      },
+      {
+        "y": "0px",
+        "i": "DivkE8H",
+        "x": "auto",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "auto",
+        "maxW": "1980px"
+      },
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "auto",
+        "y": "0px",
+        "i": "SectionXrHN",
+        "minH": "20px",
+        "minW": "20px",
+        "display": "flex",
+        "position": "relative",
+        "maxW": "1980px",
+        "x1": "auto"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivkE8H"
+      },
+      {
+        "y": "5px",
+        "i": "SectionXrHN"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivkE8H"
+      },
+      {
+        "i": "SectionXrHN"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivkE8H"
+      },
+      {
+        "i": "SectionXrHN"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivkE8H"
+      },
+      {
+        "i": "SectionXrHN"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivkE8H"
+      },
+      {
+        "i": "SectionXrHN"
+      }
+    ]
+  },
+  "meta": {
+    "name": "Contact",
+    "id": "contact",
+    "previewImage": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAasAAADKCAYAAAAbzm8mAAAAAXNSR0IArs4c6QAAIABJREFUeF7tnQm8TVX7x59ryJAh85BCaJCh0vSigUilQf6VJqUXDaiQDKVEk6FIqRQVSTIkjYpoUIQiDVwVl8xzXlMu7v1/fqvOfV2v4RytfZ19z3d9Pvdz7z1n72c967vW3r/9rLX2Wknp6enpRoIABCAAAQjEMYEkxCqOawfXIAABCEDAEUCsaAgQgAAEIBD3BBCruK8iHIQABCAAAcSKNgABCEAAAnFPALGK+yrCQQhAAAIQQKxoAxCAAAQgEPcEEKu4ryIchAAEIAABxIo2AAEIQAACcU8AsYr7KsJBCEAAAhBArGgDEIAABOKMwI65C2xt/+G2Z/OWOPMsOnfy1TjJSnVrZTmOzh/dCVEchVhFAYlDIAABCGQVgY2vjrfl7XtnVXaB5ZMjXx6rmjLJcuTP5yUPxMoLRoxAAAIQ8EAgPd1+KHyOB0PxYSLf6adYlS+Ge3EmZrGaN2+edezY0fZe//ahhx6y+++/P8OhPHny2Msvv2w5c+a0cePGWffu3b04ixEIQAAC2ZnA7rUbbH7lS7NPEXMkWY0/ZnopT8xiddxxx9ny5cszZS5BuuaaazJ9Vq5cOUtOTnbHnnTSSV6c3dtIWlqa3X333Xb11VdbgwYNvNvHIAQgAIGsJpCassKSa16d1dkGml+N/8zyYj9msSpYsKBt3br1kGJVoEAB27Llv4ODTz/9tL3wwgs2a9YsK1as2D92fu3atVaqVCk7//zz7YsvvvjH9jAAAQhA4EgTQKwOXANexGratGl23nnnZcplX7FSV+Djjz9ua9assZIlS2Ycm5KSYgsXLrRTTz3VFLUprVq1yn744QerWLGinXjiie6znTt32uzZs01djGeccYblyJHD3nnnHatRo4ZVrlzZCeO3335rRYoUsZo1a1pSUpItWrTI2dHxivR+/fVXK1GihBUtWtTlqWMleIoAlyxZYmeffbblzZvXpk+f7nyUbRIEIACBrCKAWAUoVg0bNrRJkyZZ48aN7aOPPsrI6UBipYhIgqGkaKtTp07ub4nLyJEjrVChQnbllVeauvmUunXrZl27dnXCtXHjRveZROSbb76x/PnzW4sWLaxnz5528skn244dO9z38umZZ55xAihBkpAp+qpTp449+eST1q5dO1OEqG7EY445xh599FF3noRQYrV582b3f+vWrd3YGwkC8UJA7fe3336zzp07u4cy/a0HsSCTuvInTpzorgc9yL300ks2fPjBB8337Nlj69evdw+DsaSff/7ZfvzxR/dQe++99x7yVN0bdP3mzp37kMdGc8DUqVPt888/t7p167peoIONt4tF7dq192tW96/Vq1db2bJlo8k245hYxCpHvrxW8d3nbG2fV6zw1Q1s/aCR9mdyyn7zy12mhCXlymmpy1bv9/uit15lG4e/m+m7ordcZWX7drSFta6zkvffZusGvmGpKZmHgKIp3BHrBnzllVds165dTlwkGueee677WxMuJFrXXnutE4doxKpw4cJWpkwZmzx5sqv0XLlyWb58+WzDhg2uoWg8SlFP7969XcOVfV2cbdq0sS+//NJ1AUqslP+wYcNszpw59uabb1q/fv3c7xtvvNE1Oo2nXX/99Va6dGl74oknnEhFxEoCKYGS+OniVwSnC0aCuWzZMtu0aVM09cExEMgSArpW3nvvPbvpppusfv36tn37dnv++eddO9U1cuutt7o2X6lSJTe56fXXX3cPXDquQ4cOh+XjqFGj3E1bPRWLFy+2u+66y/V4PPvss0649AB63333uWusSZMmVqVKFRsyZIiVL1/eHnvssZjynDJlij388MM2YMAA19Oh80844QR3n5CIqQdEvTH9+/e3sWPH2ty5c+21116zvn37unw00evBBx+09u3b2/HHHx9T3hIYDVFErvk//vjD9KMytm3b1v2uWrWqrVy50vnWsmVLmzlzpg0cONDdWyTmyv+CCy6wDz74wPXg9OnTJyYfYhGr44f2sj2bt9qK+/pa0lG5LSl3Liv37AOWtjPV1j09zMo80d7Stm63lV0H2InTR9ofb0+y7d/Nt0KX1LWVXftbgfPPskKX1rX1L75llSa/Yin/1962fvbfyRB5T61slT552X4uV9+Kt7neNg6bYGWf7GDb5yywjcMnRF2uIyZWior0xKRUoUIFmzBhgrvJ6/ctt9ySMU6lxqVKjaRIN6AER5WoKKZevXpOnD7++GNXwRIQCZguCD3hNGvWzF0gaiR33HGHu/AkVr169bKvvvrKXZQSKzUuXcC6kPXEN2LECNegP/vsMydggwYNcl2QasQXXnihu6glhHpK1VOZRHfGjBl2+umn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",
+    "activeBreakpoints": [
+      "lg",
+      "md",
+      "sm"
+    ],
+    "autoResponsiveComponents": {
+      "sm": [],
+      "md": [],
+      "bp_1280": [],
+      "bp_1440": [],
+      "bp_1920": []
+    },
+    "title": "",
+    "metaDescription": "",
+    "variantOf": "",
+    "favIcon": "",
+    "headExtras": "",
+    "isPageAiGeneratable": true,
+    "pagePrompt": "Contact",
+    "aiGenerationCount": 1
+  },
+  "id": "628f24c129990a5968e5acc5",
+  "timestamp": {
+    "_seconds": 1656756319,
+    "_nanoseconds": 18000000
+  },
+  "Sectioncb2k": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanLwJW",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Sectioncb2k"
+      },
+      {
+        "h": "100px",
+        "w": "100%",
+        "i": "TextAreaX1KM",
+        "x": "0px",
+        "y": "0px",
+        "display": "block",
+        "parent": "Sectioncb2k"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanLwJW"
+      },
+      {
+        "i": "TextAreaX1KM"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanLwJW"
+      },
+      {
+        "i": "TextAreaX1KM"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanLwJW"
+      },
+      {
+        "i": "TextAreaX1KM"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanLwJW"
+      },
+      {
+        "i": "TextAreaX1KM"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanLwJW"
+      },
+      {
+        "i": "TextAreaX1KM"
+      }
+    ]
+  },
+  "SectionVKg1": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanXz84",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "SectionVKg1"
+      },
+      {
+        "x": "0px",
+        "x1": "0px",
+        "y1": "0px",
+        "y": "0px",
+        "w": "100%",
+        "i": "InputR1Oe",
+        "h": "auto",
+        "display": "block",
+        "position": "relative",
+        "parent": "SectionVKg1"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanXz84"
+      },
+      {
+        "i": "InputR1Oe"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanXz84"
+      },
+      {
+        "i": "InputR1Oe"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanXz84"
+      },
+      {
+        "i": "InputR1Oe"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanXz84"
+      },
+      {
+        "i": "InputR1Oe"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanXz84"
+      },
+      {
+        "i": "InputR1Oe"
+      }
+    ]
+  },
+  "DivAnGe": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SectionVKg1",
+        "minH": "20px",
+        "minW": "20px",
+        "position": "relative",
+        "parent": "DivAnGe",
+        "display": "flex",
+        "moved": true
+      }
+    ]
+  },
+  "SectionZJEP": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanBYaA",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "SectionZJEP"
+      },
+      {
+        "x": "0px",
+        "x1": "0px",
+        "y1": "0px",
+        "y": "0px",
+        "w": "100%",
+        "i": "InputNtjO",
+        "h": "auto",
+        "display": "block",
+        "position": "relative",
+        "parent": "SectionZJEP"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanBYaA"
+      },
+      {
+        "i": "InputNtjO"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanBYaA"
+      },
+      {
+        "i": "InputNtjO"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanBYaA"
+      },
+      {
+        "i": "InputNtjO"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanBYaA"
+      },
+      {
+        "i": "InputNtjO"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanBYaA"
+      },
+      {
+        "i": "InputNtjO"
+      }
+    ]
+  },
+  "DivIx0x": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "SectionZJEP",
+        "minH": "20px",
+        "minW": "20px",
+        "position": "relative",
+        "parent": "DivIx0x",
+        "display": "flex",
+        "moved": true
+      }
+    ]
+  },
+  "DivrgxD": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "DivAnGe",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "NaNpx",
+        "parent": "DivrgxD"
+      },
+      {
+        "y": "0px",
+        "i": "DivIx0x",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "NaNpx",
+        "parent": "DivrgxD"
+      },
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Sectioncb2k",
+        "minH": "20px",
+        "minW": "20px",
+        "position": "relative",
+        "parent": "DivrgxD",
+        "display": "flex"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "ButtonNQFw",
+        "position": "relative",
+        "parent": "DivrgxD",
+        "x": "0px",
+        "y": "0px",
+        "moved": true
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivAnGe"
+      },
+      {
+        "i": "DivIx0x"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivAnGe"
+      },
+      {
+        "i": "DivIx0x"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivAnGe"
+      },
+      {
+        "i": "DivIx0x"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivAnGe"
+      },
+      {
+        "i": "DivIx0x"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivAnGe"
+      },
+      {
+        "i": "DivIx0x"
+      }
+    ]
+  },
+  "Section4Xgn": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanXHea",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Section4Xgn"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanL7Mp",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Section4Xgn"
+      },
+      {
+        "y": "0px",
+        "i": "DivrgxD",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "x1": "NaNpx",
+        "parent": "Section4Xgn",
+        "maxW": "560px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanXHea"
+      },
+      {
+        "i": "DivrgxD"
+      },
+      {
+        "i": "SpanL7Mp"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanXHea"
+      },
+      {
+        "i": "DivrgxD"
+      },
+      {
+        "i": "SpanL7Mp"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanXHea"
+      },
+      {
+        "i": "DivrgxD"
+      },
+      {
+        "i": "SpanL7Mp"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanXHea"
+      },
+      {
+        "i": "DivrgxD"
+      },
+      {
+        "i": "SpanL7Mp"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanXHea"
+      },
+      {
+        "i": "DivrgxD"
+      },
+      {
+        "i": "SpanL7Mp"
+      }
+    ]
+  },
+  "Section1Jb6": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0auto",
+        "i": "Section4Xgn",
+        "minH": "20px",
+        "minW": "20px",
+        "position": "relative",
+        "parent": "Section1Jb6",
+        "display": "flex",
+        "x1": "0px",
+        "maxW": "560px",
+        "y1": "auto"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Section4Xgn"
+      }
+    ],
+    "md": [
+      {
+        "h": "auto",
+        "y": "0px",
+        "i": "Section4Xgn"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Section4Xgn"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Section4Xgn"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Section4Xgn"
+      }
+    ]
+  },
+  "SectionLZ7L": {
+    "lg": [
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "100%",
+        "i": "HTMLCodepCW4",
+        "h": "auto",
+        "maxW": "560px"
+      },
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "Section1Jb6",
+        "minH": "20px",
+        "minW": "20px",
+        "position": "relative",
+        "parent": "SectionLZ7L",
+        "display": "flex",
+        "maxW": "560px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Section1Jb6"
+      },
+      {
+        "i": "HTMLCodepCW4"
+      }
+    ],
+    "md": [
+      {
+        "h": "auto",
+        "i": "Section1Jb6",
+        "static": false
+      },
+      {
+        "i": "HTMLCodepCW4"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Section1Jb6"
+      },
+      {
+        "i": "HTMLCodepCW4"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Section1Jb6"
+      },
+      {
+        "i": "HTMLCodepCW4"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Section1Jb6"
+      },
+      {
+        "i": "HTMLCodepCW4"
+      }
+    ]
+  },
+  "DivkE8H": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0auto",
+        "y": "0px",
+        "i": "SectionLZ7L",
+        "minH": "0px",
+        "minW": "20px",
+        "position": "relative",
+        "display": "flex",
+        "maxW": "1200px",
+        "x1": "auto",
+        "y1": "0px",
+        "parent": "DivkE8H"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Divudlr": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "fit-content",
+        "x": "0auto",
+        "y": "0px",
+        "i": "Container92bx",
+        "maxW": "1200px",
+        "position": "relative",
+        "display": "flex",
+        "x1": "auto",
+        "parent": "Divudlr"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "Div9lfS": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Fonts5tyQ",
+        "minW": "10px",
+        "minH": "10px",
+        "display": "block",
+        "parent": "Div9lfS"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Fonts5tyQ"
+      }
+    ],
+    "md": [
+      {
+        "w": "auto",
+        "h": "auto",
+        "i": "Fonts5tyQ",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Fonts5tyQ",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Fonts5tyQ",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Fonts5tyQ",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "DivmH18": {
+    "lg": [
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "FontsZyf1",
+        "x1": "0px",
+        "y1": "0px",
+        "minW": "10px",
+        "minH": "10px",
+        "display": "block",
+        "parent": "DivmH18"
+      }
+    ],
+    "sm": [
+      {
+        "i": "FontsZyf1"
+      }
+    ],
+    "md": [
+      {
+        "w": "auto",
+        "h": "auto",
+        "i": "FontsZyf1"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "FontsZyf1"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "FontsZyf1"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "FontsZyf1"
+      }
+    ]
+  },
+  "Div9aCb": {
+    "lg": [
+      {
+        "i": "DivmH18",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "none",
+        "parent": "Div9aCb"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanEfif",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div9aCb",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanMt39",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div9aCb",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Span5LaG",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div9aCb",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Span9awK",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Div9aCb",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Button2JZx",
+        "position": "relative",
+        "parent": "Div9aCb",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivmH18"
+      },
+      {
+        "i": "SpanEfif"
+      },
+      {
+        "i": "SpanMt39"
+      },
+      {
+        "i": "Span5LaG"
+      },
+      {
+        "i": "Span9awK"
+      },
+      {
+        "i": "Button2JZx"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivmH18",
+        "w": "100%",
+        "display": "flex",
+        "static": false,
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanEfif",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanMt39",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5LaG",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span9awK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Button2JZx",
+        "static": false,
+        "display": "none"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanEfif",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanMt39",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5LaG",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span9awK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanEfif",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanMt39",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5LaG",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span9awK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanEfif",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "SpanMt39",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span5LaG",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      },
+      {
+        "i": "Span9awK",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "Container92bx": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "Div9lfS",
+        "x": "0px",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "none",
+        "parent": "Container92bx"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "SpanTHMX",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "Container92bx",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "i": "Div9aCb",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "flex",
+        "parent": "Container92bx",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Div9lfS",
+        "static": false
+      },
+      {
+        "i": "Div9aCb"
+      },
+      {
+        "i": "SpanTHMX"
+      }
+    ],
+    "md": [
+      {
+        "i": "Div9lfS",
+        "display": "flex"
+      },
+      {
+        "i": "Div9aCb",
+        "h": "fit-content",
+        "w": "100%",
+        "display": "none",
+        "static": false,
+        "minH": "100vh",
+        "position": "fixed"
+      },
+      {
+        "i": "SpanTHMX",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Div9lfS"
+      },
+      {
+        "i": "SpanTHMX",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Div9lfS"
+      },
+      {
+        "i": "SpanTHMX",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Div9lfS"
+      },
+      {
+        "i": "SpanTHMX",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "SectionXrHN": {
+    "lg": [
+      {
+        "w": "100%",
+        "h": "auto",
+        "x": "auto",
+        "y": "0px",
+        "i": "ContainerYpta",
+        "parent": "SectionXrHN",
+        "display": "flex",
+        "x1": "auto",
+        "y1": "0px",
+        "maxW": "1200px"
+      },
+      {
+        "w": "900%",
+        "h": "1px",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivKJxK",
+        "minH": "1px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "block",
+        "parent": "SectionXrHN",
+        "maxW": "1140px"
+      },
+      {
+        "y": "0px",
+        "i": "DivitSf",
+        "x": "auto",
+        "h": "auto",
+        "w": "fit-content",
+        "display": "flex",
+        "parent": "SectionXrHN",
+        "x1": "auto"
+      }
+    ],
+    "sm": [
+      {
+        "i": "ContainerYpta"
+      },
+      {
+        "i": "DivKJxK"
+      }
+    ],
+    "md": [
+      {
+        "i": "ContainerYpta"
+      },
+      {
+        "w": "100%",
+        "i": "DivKJxK",
+        "maxW": "900px"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "ContainerYpta"
+      },
+      {
+        "i": "DivKJxK"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "ContainerYpta"
+      },
+      {
+        "i": "DivKJxK"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "ContainerYpta"
+      },
+      {
+        "i": "DivKJxK"
+      }
+    ]
+  },
+  "DivTjRX": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Span7nIR",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivTjRX"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpantFaX",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivTjRX"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "Spanz2A5",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivTjRX"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanGjRZ",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivTjRX"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanWsYr",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivTjRX"
+      }
+    ],
+    "sm": [
+      {
+        "i": "Span7nIR"
+      },
+      {
+        "i": "SpantFaX"
+      },
+      {
+        "i": "Spanz2A5"
+      },
+      {
+        "i": "SpanGjRZ"
+      },
+      {
+        "i": "SpanWsYr"
+      }
+    ],
+    "md": [
+      {
+        "i": "Span7nIR"
+      },
+      {
+        "i": "SpantFaX"
+      },
+      {
+        "i": "Spanz2A5"
+      },
+      {
+        "i": "SpanGjRZ"
+      },
+      {
+        "i": "SpanWsYr"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "Span7nIR"
+      },
+      {
+        "i": "SpantFaX"
+      },
+      {
+        "i": "Spanz2A5"
+      },
+      {
+        "i": "SpanGjRZ"
+      },
+      {
+        "i": "SpanWsYr"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "Span7nIR"
+      },
+      {
+        "i": "SpantFaX"
+      },
+      {
+        "i": "Spanz2A5"
+      },
+      {
+        "i": "SpanGjRZ"
+      },
+      {
+        "i": "SpanWsYr"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "Span7nIR"
+      },
+      {
+        "i": "SpantFaX"
+      },
+      {
+        "i": "Spanz2A5"
+      },
+      {
+        "i": "SpanGjRZ"
+      },
+      {
+        "i": "SpanWsYr"
+      }
+    ]
+  },
+  "DivkgTQ": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivTjRX",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivkgTQ"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "DivTjRX"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivTjRX"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivTjRX"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivTjRX"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivTjRX"
+      }
+    ]
+  },
+  "DivDBsR": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanGDPs",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivDBsR"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanlAgD",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivDBsR"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanDPfi",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivDBsR"
+      },
+      {
+        "w": "fit-content",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "SpanDiOF",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "parent": "DivDBsR"
+      }
+    ],
+    "sm": [
+      {
+        "i": "SpanGDPs"
+      },
+      {
+        "i": "SpanDiOF"
+      },
+      {
+        "i": "SpanlAgD"
+      },
+      {
+        "i": "SpanDPfi"
+      }
+    ],
+    "md": [
+      {
+        "i": "SpanGDPs"
+      },
+      {
+        "i": "SpanDiOF"
+      },
+      {
+        "i": "SpanlAgD"
+      },
+      {
+        "i": "SpanDPfi"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "SpanGDPs"
+      },
+      {
+        "i": "SpanDiOF"
+      },
+      {
+        "i": "SpanlAgD"
+      },
+      {
+        "i": "SpanDPfi"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "SpanGDPs"
+      },
+      {
+        "i": "SpanDiOF"
+      },
+      {
+        "i": "SpanlAgD"
+      },
+      {
+        "i": "SpanDPfi"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "SpanGDPs"
+      },
+      {
+        "i": "SpanDiOF"
+      },
+      {
+        "i": "SpanlAgD"
+      },
+      {
+        "i": "SpanDPfi"
+      }
+    ]
+  },
+  "DivyAM4": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivDBsR",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivyAM4"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "DivDBsR"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivDBsR"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivDBsR"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivDBsR"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivDBsR"
+      }
+    ]
+  },
+  "DivVqr0": {
+    "lg": [
+      {
+        "w": "50%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivkgTQ",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivVqr0",
+        "y1": "0px"
+      },
+      {
+        "w": "50%",
+        "h": "auto",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivyAM4",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "DivVqr0",
+        "y1": "0px"
+      }
+    ],
+    "sm": [
+      {
+        "w": "100%",
+        "i": "DivkgTQ"
+      },
+      {
+        "w": "100%",
+        "i": "DivyAM4"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivkgTQ"
+      },
+      {
+        "i": "DivyAM4"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivkgTQ"
+      },
+      {
+        "i": "DivyAM4"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivkgTQ"
+      },
+      {
+        "i": "DivyAM4"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivkgTQ"
+      },
+      {
+        "i": "DivyAM4"
+      }
+    ]
+  },
+  "DivJmlD": {
+    "lg": [
+      {
+        "x": "0px",
+        "x1": "0px",
+        "y1": "0px",
+        "y": "0px",
+        "w": "100%",
+        "i": "Inputv6iM",
+        "h": "auto",
+        "display": "block",
+        "position": "relative",
+        "parent": "DivJmlD",
+        "dragging": true,
+        "maxW": "300px"
+      },
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "ButtonRc8K",
+        "position": "relative",
+        "parent": "DivJmlD",
+        "x": "0px",
+        "y": "0px"
+      }
+    ],
+    "md": [],
+    "bp_1920": [],
+    "sm": [],
+    "bp_1440": [],
+    "bp_1280": []
+  },
+  "DivXR88": {
+    "lg": [
+      {
+        "w": "fit-content",
+        "h": "fit-content",
+        "i": "Span0dl0",
+        "display": "block",
+        "minH": "10px",
+        "minW": "16px",
+        "position": "relative",
+        "parent": "DivXR88",
+        "x": "NaNpx",
+        "y": "NaNpx"
+      },
+      {
+        "y": "0px",
+        "i": "DivJmlD",
+        "x": "0px",
+        "h": "auto",
+        "w": "100%",
+        "display": "flex",
+        "parent": "DivXR88"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivJmlD",
+        "w": "70%"
+      },
+      {
+        "i": "Span0dl0",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivJmlD"
+      },
+      {
+        "i": "Span0dl0",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivJmlD",
+        "w": "100%"
+      },
+      {
+        "i": "Span0dl0"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivJmlD"
+      },
+      {
+        "i": "Span0dl0",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivJmlD"
+      },
+      {
+        "i": "Span0dl0",
+        "x": 0,
+        "y": 0,
+        "x1": 0,
+        "y1": 0
+      }
+    ]
+  },
+  "ContainerYpta": {
+    "lg": [
+      {
+        "y": "0px",
+        "i": "DivXR88",
+        "x": "0px",
+        "h": "auto",
+        "w": "50%",
+        "display": "flex",
+        "parent": "ContainerYpta"
+      },
+      {
+        "w": "40%",
+        "h": "fit-content",
+        "x": "0px",
+        "y": "0px",
+        "i": "DivVqr0",
+        "minH": "20px",
+        "minW": "20px",
+        "x1": "0px",
+        "display": "flex",
+        "parent": "ContainerYpta"
+      }
+    ],
+    "sm": [
+      {
+        "i": "DivXR88"
+      },
+      {
+        "i": "DivVqr0"
+      }
+    ],
+    "md": [
+      {
+        "i": "DivXR88",
+        "w": "100%"
+      },
+      {
+        "w": "100%",
+        "i": "DivVqr0"
+      }
+    ],
+    "bp_1280": [
+      {
+        "i": "DivXR88"
+      },
+      {
+        "i": "DivVqr0"
+      }
+    ],
+    "bp_1440": [
+      {
+        "i": "DivXR88"
+      },
+      {
+        "i": "DivVqr0"
+      }
+    ],
+    "bp_1920": [
+      {
+        "i": "DivXR88"
+      },
+      {
+        "i": "DivVqr0"
+      }
+    ]
+  },
+  "version": 78,
+  "DivitSf": {
+    "lg": [
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCode5zuu",
+        "h": "fit-content",
+        "parent": "DivitSf"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCode8C5O",
+        "h": "fit-content",
+        "parent": "DivitSf"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodeRFdN",
+        "h": "fit-content",
+        "parent": "DivitSf"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCode1JMC",
+        "h": "fit-content",
+        "parent": "DivitSf"
+      },
+      {
+        "x": "0px",
+        "y": "0px",
+        "w": "30px",
+        "i": "HTMLCodes9MT",
+        "h": "fit-content",
+        "parent": "DivitSf"
+      }
+    ],
+    "sm": [],
+    "md": [],
+    "bp_1280": [],
+    "bp_1440": [],
+    "bp_1920": []
+  }
+}
